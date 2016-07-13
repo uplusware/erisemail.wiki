@@ -1,16 +1,16 @@
 * Install and configure MariaDB and memcached and their development libraries.
 
-`sudo apt-get install libssl-dev`
+** `sudo apt-get install libssl-dev`
 
-`sudo apt-get install openssl`
+** `sudo apt-get install openssl`
 
-`sudo apt-get install mariadb-server`
+** `sudo apt-get install mariadb-server`
 
-`sudo apt-get install libmariadbclient-dev`
+** `sudo apt-get install libmariadbclient-dev`
 
-`sudo apt-get install memcached`
+** `sudo apt-get install memcached`
 
-`sudo apt-get install libmemcached-dev`
+** `sudo apt-get install libmemcached-dev`
 
 * Run release.sh to generate the installation files package
 * run intsall.sh in installation package
