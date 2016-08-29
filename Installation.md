@@ -5,8 +5,8 @@
  * `sudo apt-get install libmariadbclient-dev`
  * `sudo apt-get install memcached`
  * `sudo apt-get install libmemcached-dev`
- * Run release.sh to generate the installation files package
- * run intsall.sh in installation package
+ * Run `release.sh` to generate the installation files package
+ * run `sudo intsall.sh' in installation package
 * configure /etc/erisemail/erisemail.conf (Please refer README-EN.html or README-ZH.html in the installation package)
 * `sudo /etc/init.d/eriseutil --install`
 * `sudo /etc/init.d/erisemail start`
