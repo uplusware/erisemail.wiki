@@ -1,4 +1,4 @@
-# Ubuntu
+# On Ubuntu
 * Install and configure MariaDB and memcached and their development libraries.
  * `sudo apt-get install libssl-dev`
  * `sudo apt-get install openssl`
