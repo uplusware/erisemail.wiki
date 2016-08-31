@@ -6,8 +6,8 @@
  * `sudo apt-get install memcached`
  * `sudo apt-get install libmemcached-dev`
  * Run `release.sh` to generate the installation files package
- * run `sudo intsall.sh` in installation package
+ * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
  * Please refer README-EN.html or README-ZH.html in the installation package
-* `sudo /etc/init.d/eriseutil --install`
-* `sudo /etc/init.d/erisemail start`
+* Run `sudo /etc/init.d/eriseutil --install` to intstall the server
+* Run `sudo /etc/init.d/erisemail start` to start the service
