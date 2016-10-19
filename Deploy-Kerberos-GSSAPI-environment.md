@@ -59,5 +59,7 @@
 
 ### test:
 `gsasl --connect mail.example.com:143 -a user1@example.com -d`
+
 `gsasl --connect mail.example.com:25 -a user1@example.com -d`
+
 `gsasl --connect mail.example.com:110 -a user1@example.com -d`
