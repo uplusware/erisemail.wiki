@@ -46,16 +46,16 @@
 
 `kinit -k smtp/mail.example.com`
 
-'klist -k -t /etc/krb5.keytab`
+`klist -k -t /etc/krb5.keytab`
 
 ### client:
 `export KRB5_KTNAME=/etc/krb5.keytab`
 
-`sudo apt-get install krb5-user'
+`sudo apt-get install krb5-user`
 
 `kinit -k user1`
 
-'klist -k -t /etc/krb5.keytab`
+`klist -k -t /etc/krb5.keytab`
 
 ### test:
 `gsasl --connect mail.example.com:143 -a user1@example.com -d`
