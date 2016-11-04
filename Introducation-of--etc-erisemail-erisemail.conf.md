@@ -1,5 +1,3 @@
-# Introducation of /etc/erisemail/erisemail.conf
-
 ### Encoding
 The encoding way of storage in MySQL(just only support GB2312, UTF-8 and UCS2)，and the default value is UTF-8.
 Please don't change this key's value after installing database of eRisemail(after running sudo eriseutil --install)
