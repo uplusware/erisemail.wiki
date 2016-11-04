@@ -1,3 +1,5 @@
+## Introducation of /etc/erisemail/erisemail.conf
+
 ### Encoding
 The encoding way of storage in MySQL(just only support GB2312, UTF-8 and UCS2)，and the default value is UTF-8.
 Please don't change this key's value after installing database of eRisemail(after running sudo eriseutil --install)
@@ -128,3 +130,116 @@ The Maximum limited number of connection with MySQL for every service
 
 ### MEMCACHEDList
 memcache server list(Format: IP:port). Can be more than one MEMCACHEDList.
+
+## Introducation of erisemail's tools
+
+### eriseadduser	
+add a user to the system except for "admin"(it's the default administrator account id)
+
+Usage:eriseadduser username password alias
+
+### erisedeluser	
+remove a user from the system
+
+Usage:erisedeluser username
+
+### eriseaddgroup	
+add a group to the system(the group name dpn't permit to be same as appended user name)
+
+Usage:eriseaddgroup groupname password alias
+Usage:eriseaddgroup groupname alias
+
+### erisedelgroup	
+remove a group from the system
+
+Usage:erisedeluser groupname
+
+### eriseaddusertogroup	
+insert a user to a mail group
+
+Usage:eriseaddusertogroup username groupname
+
+### erisedeluserfromgroup	
+remove a user from a mail group
+
+Usage:erisedeluserfromgroup username groupname
+
+### erisepasswd	
+update the password of user or group
+
+Usage:erisepasswd username | groupname
+
+### eriseenableuser	
+active the user
+
+Usage:eriseenableuser username
+
+### erisedisableuser	
+disable the user
+
+Usage:erisedisableuser username
+
+### eriseutil	
+The utility of erisemail system
+
+Usage:eriseutil --install
+
+Usage:eriseutil --uninstall
+
+Usage:eriseutil -a user_group_name password alias [-u|-g] [-A|-U]
+
+Usage:eriseutil -a user_group_name alias [-u|-g] [-A|-U]
+
+Usage:eriseutil -d user_group_name
+
+Usage:eriseutil -p username
+
+Usage:eriseutil -A username groupname
+
+Usage:eriseutil -D username groupname
+
+Usage:eriseutil -l --level
+
+Usage:eriseutil -s --level username level_id
+
+Usage:eriseutil -s --defaultlevel level_id
+
+Usage:eriseutil -a --level level_name level_description level_mailmaxsize level_boxmaxsize level_audit(yes/no) level_mailsizethreshold level_attachsizethreshold
+
+Usage:eriseutil -l --user
+
+Usage:eriseutil -l --group groupname
+
+Usage:eriseutil --disable user_group_name
+
+Usage:eriseutil --enable user_group_name
+
+Usage:eriseutil --encode
+
+Usage:eriseutil --upgrade
+
+## Introducation web components
+
+Siance v1.3, the system has an embedded web server, and it both supports HTTP and HTTPS. So user no need install and configuate any other web server
+Web management UI's Url: http://IP:port/admin
+
+## Introducation of /var/log/erisemail/MTA-*.log
+
+MTA access list named by date of each day
+User can refer the information of the log file to find out the IP which should be appended in /etc/erisemail/reject.list
+
+## Introducation of /etc/erisemail/domain.list
+
+Local domains list
+Support multiple domains, share account id, non-independed
+Introducation of /etc/erisemail/permit.list
+
+User can add the permited IP(s) to the file. And can be used * to match any substring.
+
+## Introducation of /etc/erisemail/reject.list
+
+User can add the rejected IP(s) to the file. And can be used * to match any substring.
+
+## Introducation of /etc/erisemail/webadmin.list
+
+The list of IPs which can access the management web UI. And can be used * to match any substring.
