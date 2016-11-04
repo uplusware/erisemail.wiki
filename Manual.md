@@ -1,6 +1,5 @@
 ## About eRisemail server
 * Free e-mail server which supports Linux
-* Independently develop, not integrate with any third party systems. Easy installation and configuration, but powerful function.
 * Support GB2312, UTF-8 and UCS2 Format
 * Upon installation, SMTP(SSL/TLS), POP3(SSL/TLS), IMAP4(SSL/TLS) and WebMail(HTTP/HTTPS) is ready.
 * Based on Linux and MariaDB, both are free
