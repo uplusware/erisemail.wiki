@@ -2,7 +2,7 @@
 
 ### Encoding
 The encoding way of storage in MySQL(just only support GB2312, UTF-8 and UCS2)，and the default value is UTF-8.
-Please don't change this key's value after installing database of eRisemail （after running sudo eriseutil --install）
+Please don't change this key's value after installing database of eRisemail(after running sudo eriseutil --install)
 
 If need change this key's value, please convert the HTML files to corresponding format via tools and modify the charset in all HTML files' content before installing the eRisemail database.
 
