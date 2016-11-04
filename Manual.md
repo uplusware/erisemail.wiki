@@ -8,7 +8,7 @@
 * Support iCalendar Format(RFC2445) / Mozilla Thunderbird Lightning Plugin
 * Support the mail with huge size attachment( Maximum size is 2G )
 * Support mail rapid index, cache and access
-* Support loading and extending anti-junkmail engine dynamically and support to redevelop the engine
+* Support loading and extending anti-junkmail engine
 * Storage is based on MariaDB. So it's easy to maintain and backup mail data via scripts.
 * The best selection for small and medium-sized E-mail application.
 * Recommend to install the sytem at Ubutun or CentOS
