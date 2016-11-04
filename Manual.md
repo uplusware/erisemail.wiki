@@ -204,7 +204,10 @@ Usage:eriseutil -s --level username level_id
 
 Usage:eriseutil -s --defaultlevel level_id
 
-Usage:eriseutil -a --level level_name level_description level_mailmaxsize level_boxmaxsize level_audit(yes/no) level_mailsizethreshold level_attachsizethreshold
+Usage:eriseutil -a --level level_name
+    level_description level_mailmaxsize
+    level_boxmaxsize level_audit(yes/no)
+    level_mailsizethreshold level_attachsizethreshold
 
 Usage:eriseutil -l --user
 
