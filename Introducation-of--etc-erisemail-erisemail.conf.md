@@ -20,9 +20,11 @@ the ip of localhost, can be empty
 ### DNSServer
 the ip of a usable dns server, can not be empty
 
-### MaxConnPerProtocal	maximum number of connection for each protocal
+### MaxConnPerProtocal
+maximum number of connection for each protocal
 
-### NumOfForwardTask	the number of forwarding task, if your mail server has a large of email to forward to others mail server every day. You can increase the valuse by depending your local computer's performance. The default value is 3.
+### NumOfForwardTask
+the number of forwarding task, if your mail server has a large of email to forward to others mail server every day. You can increase the valuse by depending your local computer's performance. The default value is 3.
 
 ### SMTPPort
 the port of SMTP service
