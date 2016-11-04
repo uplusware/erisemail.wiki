@@ -1,13 +1,12 @@
 ## About eRisemail server
 * Free e-mail server which supports Linux
 * Support GB2312, UTF-8 and UCS2 Format
-* Upon installation, SMTP(SSL/TLS), POP3(SSL/TLS), IMAP4(SSL/TLS) and WebMail(HTTP/HTTPS) is ready.
+* Support SMTP, POP3, IMAP4, HTTP and SSL/TLS
 * Based on Linux and MariaDB, both are free
 * Support Mail Group, Customize User Policy, Mail Audit and Web Managemant UI
 * Support popular email client( Outlook, Thunderbird ...)
 * Support iCalendar Format(RFC2445) / Mozilla Thunderbird Lightning Plugin
 * Support the mail with huge size attachment( Maximum size is 2G )
-* Support mail rapid index, cache and access
 * Support loading and extending anti-junkmail engine
 * Storage is based on MariaDB. So it's easy to maintain and backup mail data via scripts.
 * The best selection for small and medium-sized E-mail application.
