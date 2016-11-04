@@ -90,7 +90,7 @@
 * The port of IMAPS service
 
 ### HTTPEnable
-enable HTTP Web service.(yes/no)
+* Enable HTTP Web service.(yes/no)
 
 ### HTTPPort
 * The port of HTTP web service
@@ -150,12 +150,10 @@ enable HTTP Web service.(yes/no)
 
 ### eriseadduser	
 * Add a user to the system except for "admin"(it's the default administrator account id)
-
 * Usage:eriseadduser username password alias
 
 ### erisedeluser	
 * Remove a user from the system
-
 * Usage:erisedeluser username
 
 ### eriseaddgroup	
@@ -202,39 +200,29 @@ enable HTTP Web service.(yes/no)
 * Usage:eriseutil -s --defaultlevel level_id
 * Usage:eriseutil -a --level level_name level_description level_mailmaxsize level_boxmaxsize level_audit(yes/no) level_mailsizethreshold level_attachsizethreshold
 * Usage:eriseutil -l --user
-
-Usage:eriseutil -l --group groupname
-
-Usage:eriseutil --disable user_group_name
-
-Usage:eriseutil --enable user_group_name
-
-Usage:eriseutil --encode
-
-Usage:eriseutil --upgrade
+* Usage:eriseutil -l --group groupname
+* Usage:eriseutil --disable user_group_name
+* Usage:eriseutil --enable user_group_name
+* Usage:eriseutil --encode
+* Usage:eriseutil --upgrade
 
 ## Introducation web components
-
-Siance v1.3, the system has an embedded web server, and it both supports HTTP and HTTPS. So user no need install and configuate any other web server
-Web management UI's Url: http://IP:port/admin
+* Siance v1.3, the system has an embedded web server, and it both supports HTTP and HTTPS. So user no need install and configuate any other web server
+* Web management UI's Url: http://IP:port/admin
 
 ## Introducation of /var/log/erisemail/MTA-*.log
-
-MTA access list named by date of each day
-User can refer the information of the log file to find out the IP which should be appended in /etc/erisemail/reject.list
+* MTA access list named by date of each day
+* User can refer the information of the log file to find out the IP which should be appended in /etc/erisemail/reject.list
 
 ## Introducation of /etc/erisemail/domain.list
+* Local domains list
+* Support multiple domains, share account id, non-independed
 
-Local domains list
-Support multiple domains, share account id, non-independed
-Introducation of /etc/erisemail/permit.list
-
-User can add the permited IP(s) to the file. And can be used * to match any substring.
+##Introducation of /etc/erisemail/permit.list
+* User can add the permited IP(s) to the file. And can be used * to match any substring.
 
 ## Introducation of /etc/erisemail/reject.list
-
-User can add the rejected IP(s) to the file. And can be used * to match any substring.
+* User can add the rejected IP(s) to the file. And can be used * to match any substring.
 
 ## Introducation of /etc/erisemail/webadmin.list
-
-The list of IPs which can access the management web UI. And can be used * to match any substring.
+* The list of IPs which can access the management web UI. And can be used * to match any substring.
