@@ -38,8 +38,14 @@
 ### MaxConnPerProtocal
 * Maximum number of connection for each protocal
 
-### NumOfForwardTask
+### EnableMTA
+* Enable MTA (yes/no)
+
+### MTARelayTaskNum
 * the number of forwarding task, if your mail server has a large of email to forward to others mail server every day. You can increase the valuse by depending your local computer's performance. The default value is 3.
+
+### SMTPEnable
+* Enable SMTP(yes/no)
 
 ### SMTPPort
 * The port of SMTP service
