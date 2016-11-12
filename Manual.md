@@ -38,7 +38,7 @@
 ### MaxConnPerProtocal
 * Maximum number of connection for each protocal
 
-### EnableMTA
+### MTAEnable
 * Enable MTA (yes/no)
 
 ### MTARelayTaskNum
