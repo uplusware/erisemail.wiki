@@ -35,8 +35,8 @@
 ### DNSServer
 * The ip of a usable dns server, can not be empty
 
-### MaxConnPerProtocal
-* Maximum number of connection for each protocal
+### MaxCocurrentConnNum
+* Maximum number of connection
 
 ### MTAEnable
 * Enable MTA (yes/no)
