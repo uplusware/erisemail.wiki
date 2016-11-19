@@ -1,1 +1,1 @@
-![Deploy distributed eRisemail](https://raw.githubusercontent.com/uplusware/niuhttpd/master/niuhttpd_distributed.png)
+![Deploy distributed eRisemail](https://raw.githubusercontent.com/uplusware/erisemail/master/erisemail_distributed.png)
