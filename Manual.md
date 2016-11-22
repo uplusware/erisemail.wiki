@@ -2,7 +2,7 @@
 * Free e-mail server which supports Linux
 * Support GB2312, UTF-8 and UCS2 Format
 * Support SMTP, POP3, IMAP4, HTTP and SSL/TLS
-* Based on Linux and MariaDB, both are free
+* Based on Linux and MariaDB/MySQL
 * Support Mail Group, Customize User Policy, Mail Audit and Web Managemant UI
 * Support popular email client( Outlook, Thunderbird ...)
 * Support iCalendar Format(RFC2445) / Mozilla Thunderbird Lightning Plugin
@@ -10,9 +10,7 @@
 * Support loading and extending anti-junkmail engine
 * Storage is based on MariaDB. So it's easy to maintain and backup mail data via scripts.
 * The best selection for small and medium-sized E-mail application.
-* Recommend to install the sytem at Ubutun or CentOS
-* The lastest version can be get at http://uplusware.org
-* Any question please mail to uplusware@gmail.com
+* Recommend host OS: ubuntu or centos
 
 ## Introducation of /etc/erisemail/erisemail.conf
 
