@@ -1,1 +1,0 @@
-![Deploy distributed eRisemail](https://raw.githubusercontent.com/uplusware/erisemail/master/erisemail_distributed.png) [Big Picture](https://raw.githubusercontent.com/uplusware/erisemail/master/erisemail_distributed.png)
