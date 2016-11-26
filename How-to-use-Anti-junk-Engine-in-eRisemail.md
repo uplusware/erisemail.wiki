@@ -6,10 +6,10 @@
 1. Implement the features which you desire based on the framework codes(the code is in antijunk directory).
 2. Compile to generate the engine - a .so file.
 3. For the security consideration, please stop the eRisemail service.
-4. Append a record of engine to eRisemail Filter List, _/etc/erisemail/mfilter.xml_
+4. Append a record of engine to eRisemail Filter List, _`/etc/erisemail/mfilter.xml`_
 5. Start the eRisemail service
 
-## Description of Filter List - _/etc/erisemail/mfilter.xml_
+## Description of Filter List `/etc/erisemail/mfilter.xml`
 * This XML file storages all eRisemail Filter engines
 * All the engines that are listed will be invoked in any new MTA session (SMTP session) .
 * The invoked order follows the order listed in the XML file.
@@ -19,7 +19,7 @@ libso refers to the path of the engine.
  * DROP will discard junk mail directly .
 
 ## Interface of Development Framework
-### void* mfilter_init();
+### `void* mfilter_init()`
 * Brief
  * Initiate the mfilter, invoked by MTA in a new session beginning
 * Parameter
@@ -27,7 +27,7 @@ libso refers to the path of the engine.
 * Return:
  * Return a filter's handler
 
-### void mfilter_emaildomain(void* filter, const char* domain, unsigned int len);
+### `void mfilter_emaildomain(void* filter, const char* domain, unsigned int len)`
 * Brief
  * Get the local email domain name
 * Parameter
@@ -35,7 +35,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_clientip(void* filter, const char* ip, unsigned int len);
+### `void mfilter_clientip(void* filter, const char* ip, unsigned int len)`
 * Brief
  * Get the client site's IP in a MTA session
 * Parameter
@@ -45,7 +45,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_clientdomain(void * filter, const char* domain, unsigned int len);
+### `void mfilter_clientdomain(void * filter, const char* domain, unsigned int len)`
 * Brief
  * Get the client site's domai nname in a MTA session
 * Parameter
@@ -55,7 +55,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_mailfrom(void * filter, const char* from, unsigned int len);
+### `void mfilter_mailfrom(void * filter, const char* from, unsigned int len)`
 * Brief
  * Get the address of "MAIL FROM"
 * Parameter
@@ -65,7 +65,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_rcptto(void * filter, const char* to, unsigned int len);
+### `void mfilter_rcptto(void * filter, const char* to, unsigned int len)`
 * Brief
  * Get the address of "RCPT TO"
 * Parameter
@@ -75,7 +75,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_data(void * filter, const char* from, unsigned int len);
+### `void mfilter_data(void * filter, const char* from, unsigned int len)`
 * Brief
  * Get each line of mail body
 * Parameter
@@ -85,7 +85,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_result(void * filter, int* isjunk);
+### `void mfilter_result(void * filter, int* isjunk)`
 * Brief
  * Get the result of filter
 * Parameter
@@ -94,7 +94,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### void mfilter_exit(void * filter);
+### `void mfilter_exit(void * filter)`
 * Brief
  * Destory the filter
 * Parameter
