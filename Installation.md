@@ -4,8 +4,17 @@
  * `sudo apt-get install libmariadb-client-lgpl-dev`
  * `sudo apt-get install memcached`
  * `sudo apt-get install libmemcached-dev`
- * Download openssl from http://openssl.org into the niuhttpd source code tree, and rename or ln it to openssl-1.0.x or openssl-1.1.x up to its version.
- * build the openssl and niuhttpd source code
+ * Enter the directory the source code of niuhttpd
+ * Downlload and build OpenSSL
+    * Download openssl from http://openssl.org into the niuhttpd source code tree
+    * Rename or `ln -s` it to openssl-1.0.x or openssl-1.1.x up to its version.
+    * `cd openssl-1.0.x` or `cd openssl-1.1.x`
+    * `./config`
+    * `make`
+    * `make test`
+ * Build niuhttpd
+    * `cd src/`
+    * `make` or `make openssl_v_1_1=1`
  * Run `release.sh` to generate the installation files package
  * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
