@@ -6,15 +6,15 @@
 * Enter the directory the source code of erisemail
 * Downlload and build OpenSSL
    * Download openssl from http://openssl.org into the erisemail source code tree.
-       * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz` or `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
-   * Rename or `ln -s` it to openssl-1.0.x or openssl-1.1.x up to its version.
-   * `cd openssl-1.0.x` or `cd openssl-1.1.x`
+       * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
+   * Extract and rename or `ln -s` it as openssl.
+   * `cd openssl`
    * `./config`
    * `make`
    * `make test`
 * Build erisemail
    * `cd src/`
-   * `make` or `make openssl_v_1_1=1`
+   * `make`
 * Run `release.sh` to generate the installation files package
 * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
