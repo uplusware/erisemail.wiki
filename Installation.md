@@ -6,7 +6,8 @@
  * `sudo apt-get install libmemcached-dev`
  * Enter the directory the source code of niuhttpd
  * Downlload and build OpenSSL
-    * Download openssl from http://openssl.org into the niuhttpd source code tree
+    * Download openssl from http://openssl.org into the niuhttpd source code tree.
+        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz` or `wget https://www.openssl.org/source/openssl-1.1.0c.tar.gz`
     * Rename or `ln -s` it to openssl-1.0.x or openssl-1.1.x up to its version.
     * `cd openssl-1.0.x` or `cd openssl-1.1.x`
     * `./config`
