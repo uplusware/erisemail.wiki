@@ -7,7 +7,7 @@
 * Downlload and build OpenSSL
    * Download openssl from http://openssl.org into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
-   * Extract and rename or `ln -s` it as openssl.
+   * Extract and rename or `ln -s` it to openssl.
    * `cd openssl`
    * `./config`
    * `make`
