@@ -4,5 +4,5 @@
 * [How to use Anti-junk Engine in eRisemail] (https://github.com/uplusware/erisemail/wiki/How-to-use-Anti-junk-Engine-in-eRisemail)
 * [Enable GSSAPI/Kerberos] (https://github.com/uplusware/erisemail/wiki/Enable-GSSAPI-Kerberos)
 * [Deploy Kerberos/GSSAPI environment] (https://github.com/uplusware/erisemail/wiki/Deploy-Kerberos-GSSAPI-environment)
-* [Deploy distributed erisemail servers] (https://github.com/uplusware/erisemail/wiki/Deploy-distributed-eRisemail-servers)
-* [Deploy multipile erisemail servers] (https://github.com/uplusware/erisemail/wiki/Deploy-multipile-eRisemail-servers)
+* [Deploy distributed erisemail servers] (https://github.com/uplusware/erisemail/wiki/Deploy-distributed-erisemail-servers)
+* [Deploy multipile erisemail servers] (https://github.com/uplusware/erisemail/wiki/Deploy-multipile-erisemail-servers)
