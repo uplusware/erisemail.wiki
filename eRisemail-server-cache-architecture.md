@@ -1,1 +1,1 @@
-![eRisemail server cache architecture](https://raw.githubusercontent.com/uplusware/erisemail/master/erisemail_cache_arch.png) [Big Picture](https://raw.githubusercontent.com/uplusware/erisemail/master/erisemail_cache_arch.png)
+![eRisemail server cache architecture](https://raw.githubusercontent.com/uplusware/erisemail/master/doc/erisemail_cache_arch.png) [Big Picture](https://raw.githubusercontent.com/uplusware/erisemail/master/doc/erisemail_cache_arch.png)
