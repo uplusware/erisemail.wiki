@@ -1,7 +1,7 @@
 * [Installation](https://github.com/uplusware/erisemail/wiki/Installation)
 * [Manual](https://github.com/uplusware/erisemail/wiki/Manual)
 * [Generate CA for eRisemail](https://github.com/uplusware/erisemail/wiki/Generate-CA-for-eRisemail)
-* [How to use Anti-junk Engine in eRisemail](https://github.com/uplusware/erisemail/wiki/How-to-use-Anti-junk-Engine-in-eRisemail)
+* [How to use Anti-spam Engine in eRisemail](https://github.com/uplusware/erisemail/wiki/How-to-use-Anti-spam-Engine-in-eRisemail)
 * [Enable GSSAPI/Kerberos](https://github.com/uplusware/erisemail/wiki/Enable-GSSAPI-Kerberos)
 * [Deploy Kerberos/GSSAPI environment](https://github.com/uplusware/erisemail/wiki/Deploy-Kerberos-GSSAPI-environment)
 * [Deploy distributed erisemail servers](https://github.com/uplusware/erisemail/wiki/Deploy-distributed-erisemail-servers)
