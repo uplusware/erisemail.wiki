@@ -75,7 +75,7 @@ libso refers to the path of the engine.
 * Return
  * None
 
-### `void mfilter_data(void * filter, const char* from, unsigned int len)`
+### `void mfilter_data(void * filter, const char* data, unsigned int len)`
 * Brief
  * Get each line of mail body
 * Parameter
@@ -83,6 +83,16 @@ libso refers to the path of the engine.
  * A pointer of the buffer which storage the mail body
  * The length of buffer
 * Return
+ * None
+
+### `void mfilter_eml(void * filter, const char* emlpath, unsigned int len)`
+* Brief:
+ * check the eml file
+* Parameter:
+ * The handler of the exist filter
+ * A zero teminated string to the eml file path
+ * The length of path string
+* Return:
  * None
 
 ### `void mfilter_result(void * filter, int* isjunk)`
