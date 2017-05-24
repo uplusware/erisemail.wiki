@@ -21,93 +21,93 @@ libso refers to the path of the engine.
 ## Interface of Development Framework
 ### `void* mfilter_init()`
 * Brief
- * Initiate the mfilter, invoked by MTA in a new session beginning
+  * Initiate the mfilter, invoked by MTA in a new session beginning
 * Parameter
- * None
+  * None
 * Return:
- * Return a filter's handler
+  * Return a filter's handler
 
 ### `void mfilter_emaildomain(void* filter, const char* domain, unsigned int len)`
 * Brief
- * Get the local email domain name
+  * Get the local email domain name
 * Parameter
- * The handler of the exist filter
+  * The handler of the exist filter
 * Return
- * None
+  * None
 
 ### `void mfilter_clientip(void* filter, const char* ip, unsigned int len)`
 * Brief
- * Get the client site's IP in a MTA session
+  * Get the client site's IP in a MTA session
 * Parameter
- * The handler of the exist filter
- * A pointer of the buffer which storage the ip
- *　The length of buffer
+  * The handler of the exist filter
+  * A pointer of the buffer which storage the ip
+  *　The length of buffer
 * Return
- * None
+  * None
 
 ### `void mfilter_clientdomain(void * filter, const char* domain, unsigned int len)`
 * Brief
- * Get the client site's domai nname in a MTA session
+  * Get the client site's domai nname in a MTA session
 * Parameter
- * The handler of the exist filter
- * A pointer of the buffer which storage the domain name
- * The length of buffer
+  * The handler of the exist filter
+  * A pointer of the buffer which storage the domain name
+  * The length of buffer
 * Return
- * None
+  * None
 
 ### `void mfilter_mailfrom(void * filter, const char* from, unsigned int len)`
 * Brief
- * Get the address of "MAIL FROM"
+  * Get the address of "MAIL FROM"
 * Parameter
- * The handler of the exist filter
- * A pointer of the buffer which storage the address of "MAIL FROM"
- * The length of buffer
+  * The handler of the exist filter
+  * A pointer of the buffer which storage the address of "MAIL FROM"
+  * The length of buffer
 * Return
- * None
+  * None
 
 ### `void mfilter_rcptto(void * filter, const char* to, unsigned int len)`
 * Brief
- * Get the address of "RCPT TO"
+  * Get the address of "RCPT TO"
 * Parameter
- * The handler of the exist filter
- * A pointer of the buffer which storage the address of "RCPT TO"
- * The length of buffer
+  * The handler of the exist filter
+  * A pointer of the buffer which storage the address of "RCPT TO"
+  * The length of buffer
 * Return
- * None
+  * None
 
 ### `void mfilter_data(void * filter, const char* data, unsigned int len)`
 * Brief
- * Get each line of mail body
+  * Get each line of mail body
 * Parameter
- * The handler of the exist filter
- * A pointer of the buffer which storage the mail body
- * The length of buffer
+  * The handler of the exist filter
+  * A pointer of the buffer which storage the mail body
+  * The length of buffer
 * Return
- * None
+  * None
 
 ### `void mfilter_eml(void * filter, const char* emlpath, unsigned int len)`
 * Brief:
- * check the eml file
+  * check the eml file
 * Parameter:
- * The handler of the exist filter
- * A zero teminated string to the eml file path
- * The length of path string
+  * The handler of the exist filter
+  * A zero teminated string to the eml file path
+  * The length of path string
 * Return:
- * None
+  * None
 
 ### `void mfilter_result(void * filter, int* isjunk)`
 * Brief
- * Get the result of filter
+  * Get the result of filter
 * Parameter
- * The handler of the exist filter
- * The flag whether the mail is a junk mail. -1 is a general mail, other value is junk mail
+  * The handler of the exist filter
+  * The flag whether the mail is a junk mail. -1 is a general mail, other value is junk mail
 * Return
- * None
+  * None
 
 ### `void mfilter_exit(void * filter)`
 * Brief
- * Destory the filter
+  * Destory the filter
 * Parameter
- * The handler of the exist filter
+  * The handler of the exist filter
 * Return
- * None
+  * None
