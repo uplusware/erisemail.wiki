@@ -7,3 +7,4 @@
 * [Deploy distributed erisemail servers](https://github.com/uplusware/erisemail/wiki/Deploy-distributed-erisemail-servers)
 * [Deploy multipile erisemail servers](https://github.com/uplusware/erisemail/wiki/Deploy-multipile-erisemail-servers)
 * [eRisemail server cache architecture](https://github.com/uplusware/erisemail/wiki/eRisemail-server-cache-architecture)
+* [How to Enable Apache SpamAssassin](https://github.com/uplusware/erisemail/wiki/How-to-Enable-Apache-SpamAssassin)
