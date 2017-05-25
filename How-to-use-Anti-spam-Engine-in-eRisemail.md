@@ -15,8 +15,9 @@
 * The invoked order follows the order listed in the XML file.
 libso refers to the path of the engine.
 * action means how to handle the junkmail:
- * TAG will only toggle this mail as a junk, but still recieves and storages the mail.
- * DROP will discard junk mail directly .
+  * TAG will only toggle this mail as a junk, but still recieves and storages the mail.
+  * DROP will discard junk mail directly .
+* param means the paramter for the filter
 
 ## Interface of Development Framework
 ### `void* mfilter_init(const char* param)`
