@@ -19,11 +19,11 @@ libso refers to the path of the engine.
  * DROP will discard junk mail directly .
 
 ## Interface of Development Framework
-### `void* mfilter_init()`
+### `void* mfilter_init(const char* param)`
 * Brief
   * Initiate the mfilter, invoked by MTA in a new session beginning
 * Parameter
-  * None
+  * Parameter for this filter
 * Return:
   * Return a filter's handler
 
