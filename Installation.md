@@ -19,5 +19,5 @@
 * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
  * Please refer README-EN.html or README-ZH.html in the installation package
-* Run `sudo /etc/init.d/eriseutil --install` to intstall the server
+* Run `sudo /etc/init.d/eriseutil --install` to intstall the server (make sure every step is successful.)
 * Run `sudo /etc/init.d/erisemail start` to start the service
