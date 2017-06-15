@@ -1,10 +1,13 @@
 ## About
-* Free e-mail server which supports Linux and MariaDB/MySQL
+* Scalable distributed Mail Server based on the Linux and MySQL/MariaDB (Installation)
 * Support SMTP, POP3, IMAP4, HTTP and SSL/TLS
-* Support Mail Group, Customize User Policy, Mail Audit and Web Managemant UI
-* Support iCalendar Format(RFC2445) / Mozilla Thunderbird Lightning Plugin
+* Support WebMail and WebAdmin
+* Support multiple authentication methods(CRAM-MD5 DIGEST-MD5 APOP and GSSAPI/Kerberos)
+* Support Mail Group, Customize User Policy and Mail audit
+* Support popular email client( Outlook, Thunderbird ...)
+* Support iCalendar and Mozilla Thunderbird Lightning Plugin
 * Support the mail with huge size attachment( Maximum size is 2G )
-* Support loading and extending anti-junkmail engine
+* Support Apache SpamAssassin and the Self-Defined Anti-spam Engine
 
 ## Introduction of `/etc/erisemail/erisemail.conf`
 
