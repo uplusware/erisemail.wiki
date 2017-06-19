@@ -208,22 +208,22 @@
   * Usage: `eriseutil --upgrade`
 
 ## Introduction web components
-* Siance v1.3, the system has an embedded web server, and it both supports HTTP and HTTPS. So user no need install and config any other web server
-* Web management UI's Url: http://IP:port/admin
+* Siance v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
+* WebAdmin UI's Url: http://IP:port/admin.
 
-## Introduction of `/var/log/erisemail/MTA-*.log`
-* MTA access list named by date of each day
-* User can refer the information of the log file to find out the IP which should be appended in `/etc/erisemail/reject.list`
-
-## Introduction of `/etc/erisemail/domain.list`
+## Introduction of `domain.list`
+* Path: /etc/erisemail/domain.list
 * Local domains list
 * Support multiple domains, share account id, non-independed
 
-## Introduction of `/etc/erisemail/permit.list`
+## Introduction of `permit.list`
+* Path: /etc/erisemail/permit.list
 * User can add the permitted IP(s) to the file. And can be used * to match any substring.
 
-## Introduction of `/etc/erisemail/reject.list`
+## Introduction of `reject.list`
+* Path: /etc/erisemail/reject.list
 * User can add the rejected IP(s) to the file. And can be used * to match any substring.
 
-## Introduction of `/etc/erisemail/webadmin.list`
+## Introduction of `webadmin.list`
+* Path: /etc/erisemail/webadmin.list
 * The list of IPs which can access the management web UI. And can be used * to match any substring.
