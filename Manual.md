@@ -207,9 +207,10 @@
   * Usage: `eriseutil --encode`
   * Usage: `eriseutil --upgrade`
 
-## Introduction web components
+## Introduction WebMail and WebAdmin
 * Siance v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
-* WebAdmin UI's Url: http://IP:port/admin.
+* WebMail UI's URL: http://IP:8080 or https://IP:8081
+* WebAdmin UI's URL: http://IP:8080/admin or https://IP:8081/admin
 
 ## Introduction of `domain.list`
 * Path: /etc/erisemail/domain.list
