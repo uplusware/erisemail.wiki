@@ -5,7 +5,7 @@
 * [Enable GSSAPI/Kerberos](https://github.com/uplusware/erisemail/wiki/Enable-GSSAPI-Kerberos)
 * [Deploy Kerberos/GSSAPI environment](https://github.com/uplusware/erisemail/wiki/Deploy-Kerberos-GSSAPI-environment)
 * [Distributed-deployment](https://github.com/uplusware/erisemail/wiki/Distributed-deployment)
-* [eRisemail server cache architecture](https://github.com/uplusware/erisemail/wiki/eRisemail-server-cache-architecture)
+* [Server cache architecture](https://github.com/uplusware/erisemail/wiki/Server-cache-architecture)
 * [How to Enable Apache SpamAssassin](https://github.com/uplusware/erisemail/wiki/How-to-Enable-Apache-SpamAssassin)
 * [WebMail UI](https://github.com/uplusware/erisemail/wiki/WebMail-UI)
 * [WebAdmin UI](https://github.com/uplusware/erisemail/wiki/WebAdmin-UI)
