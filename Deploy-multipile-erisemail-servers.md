@@ -1,1 +1,0 @@
-![Deploy multipile eRisemail servers](https://raw.githubusercontent.com/uplusware/erisemail/master/doc/erisemail_mulservers.png) [Big Picture](https://raw.githubusercontent.com/uplusware/erisemail/master/doc/erisemail_mulservers.png)
