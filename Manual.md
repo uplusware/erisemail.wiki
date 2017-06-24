@@ -9,8 +9,8 @@
 * Support the mail with huge size attachment( Maximum size is 2G )
 * Support Apache SpamAssassin and the Self-Defined Anti-spam Engine
 
-## Introduction of `/etc/erisemail/erisemail.conf`
-
+## Introduction of `erisemail.conf`
+#### Path: `/etc/erisemail/erisemail.conf`
 #### Encoding
 * The encoding way of storage in MySQL/MariaDB(just only support UTF-8, GB2312 and UCS2)，and the default value is UTF-8.
 * Please don't change this key's value after installing database of eRisemail(after running sudo eriseutil --install)
