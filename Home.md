@@ -9,3 +9,4 @@
 * [How to Enable Apache SpamAssassin](https://github.com/uplusware/erisemail/wiki/How-to-Enable-Apache-SpamAssassin)
 * [WebMail UI](https://github.com/uplusware/erisemail/wiki/WebMail-UI)
 * [WebAdmin UI](https://github.com/uplusware/erisemail/wiki/WebAdmin-UI)
+* [IM client config on pidgin](https://github.com/uplusware/erisemail/wiki/IM-client-config-on-pidgin)
