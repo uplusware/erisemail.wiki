@@ -1,4 +1,4 @@
-! Need to enable XMPP service in server side firstly.
+! Need to enable XMPP service in server side firstly. (Set `XMPPEnable = yes` in `/etc/erisemail.conf`)
 
 ## Basic
 
