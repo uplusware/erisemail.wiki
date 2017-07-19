@@ -102,6 +102,12 @@
 #### HTTPSPort
 * The port of HTTPS Web service
 
+#### XMPPEnable
+* Enable XMPP service.(yes/no)
+
+#### XMPPPort
+* The port of XMPP service
+
 #### PrivatePath
 * The directory path of private and temporary files
 
