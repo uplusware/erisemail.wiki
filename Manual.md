@@ -36,8 +36,8 @@
 #### MTAEnable
 * Enable MTA (yes/no)
 
-#### MTARelayTaskNum
-* the number of forwarding task, if your mail server has a large of email to forward to others mail server every day. You can increase the values by depending your local computer's performance. The default value is 3.
+#### MTARelayThreadNum
+* the number of forwarding thread, if your mail server has a large of email to forward to others mail server every day. You can increase the values by depending your local computer's performance. The default value is 3.
 
 #### SMTPEnable
 * Enable SMTP(yes/no)
