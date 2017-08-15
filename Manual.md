@@ -30,8 +30,8 @@
 #### DNSServer
 * The ip of a usable dns server, can not be empty
 
-#### MaxCocurrentConnNum
-* Maximum number of connection
+#### MDAMaxCocurrentConnNum
+* Maximum number of connection for email MDA
 
 #### MTAEnable
 * Enable MTA (yes/no)
@@ -107,6 +107,12 @@
 
 #### XMPPPort
 * The port of XMPP service
+
+#### EncryptXMPP
+* 0: Non-encrypted or TLS optional; 1: TLS required; 2: Old-SSL-based;
+
+#### XMPPWorkerThreadNum
+* XMPP workder thread number
 
 #### PrivatePath
 * The directory path of private and temporary files
