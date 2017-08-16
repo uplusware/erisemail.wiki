@@ -46,6 +46,8 @@
 
 `kinit -k smtp/mail.example.com`
 
+`kinit -k xmpp/mail.example.com`
+
 `klist -k -t /etc/krb5.keytab`
 
 ### client:
