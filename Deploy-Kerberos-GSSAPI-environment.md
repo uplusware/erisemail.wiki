@@ -7,7 +7,7 @@
 
 `sudo vim /etc/krb5kdc/kdc.conf`
 
-`sudo kdb5_util create ERISESOFT.COM -s`
+`sudo kdb5_util create EXAMPLE.COM -s`
 
 `sudo /etc/init.d/krb5-admin-server restart`
 
