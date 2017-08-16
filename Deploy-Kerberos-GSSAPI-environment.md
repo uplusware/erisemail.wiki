@@ -40,6 +40,8 @@
 
 `sudo apt-get install krb5-user`
 
+`sudo vim /etc/krb5.conf`
+
 `kinit -k imap/mail.example.com`
 
 `kinit -k pop/mail.example.com`
