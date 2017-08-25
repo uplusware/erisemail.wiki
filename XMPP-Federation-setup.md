@@ -1,3 +1,8 @@
-1. generate client certification and key for others XMPP server. The common name is the peer domain names.
+1. generate client certification and key for each XMPP server based on local CA.
 
-2. `mkdir /etc/erisemail/cert/client/${PEER_DOMAIN_NAME_1}`, `mkdir /etc/erisemail/cert/client/${PEER_DOMAIN_NAME_2}`, ... in each XMPP server.
+    * _The common name MUST be the peer domain name._
+
+2. Create a directory for each XMPP server in `/etc/erisemail/cert/client`.
+    * The directory's name is the domain name of each XMPP server.
+
+3. Copy the corresponding ca certification file, client certification file, key file and password file into the related directory(`/etc/erisemail/cert/client/${XMPP_DOMAIN_NAME}`.).
