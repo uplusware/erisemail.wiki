@@ -1,3 +1,4 @@
+NOTE: Only support "Type 6" federation. Please refer to [XEP-0238: XMPP Protocol Flows for Inter-Domain Federation](https://xmpp.org/extensions/xep-0238.html)
 1. generate client certification and key for each XMPP server based on local CA.
 
     * _The common name MUST be the peer domain name._
