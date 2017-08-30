@@ -23,6 +23,8 @@
 
 `kadmin.local: addprinc -randkey smtp/mail.erisesoft.com@ERISESOFT.COM`
 
+`kadmin.local: addprinc -randkey xmpp/mail.erisesoft.com@ERISESOFT.COM`
+
 `kadmin.local: ktadd -keytab /tmp/krb5-srv.keytab imap/mail.erisesoft.com@ERISESOFT.COM`
 
 `kadmin.local: ktadd -keytab /tmp/krb5-srv.keytab pop/mail.erisesoft.com@ERISESOFT.COM`
