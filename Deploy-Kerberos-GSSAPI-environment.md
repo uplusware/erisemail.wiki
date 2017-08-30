@@ -15,23 +15,21 @@
 
 `sudo /etc/init.d/krb5-kdc restart`
 
-`sudo kadmin.local`
+`sudo kadmin.local -q 'addprinc -randkey imap/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: addprinc -randkey imap/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'addprinc -randkey pop/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: addprinc -randkey pop/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'addprinc -randkey smtp/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: addprinc -randkey smtp/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'addprinc -randkey xmpp/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: addprinc -randkey xmpp/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: ktadd -keytab /tmp/krb5-srv.keytab imap/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: ktadd -keytab /tmp/krb5-srv.keytab pop/mail.erisesoft.com@ERISESOFT.COM`
+`sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.erisesoft.com@ERISESOFT.COM'`
 
-`kadmin.local: ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.erisesoft.com@ERISESOFT.COM`
-
-`kadmin.local: addprinc test1@ERISESOFT.COM`
+`sudo kadmin.local -q 'addprinc test1@ERISESOFT.COM'`
 
 `kadmin.local: ktadd -keytab /tmp/krb5-usr.keytab test1@ERISESOFT.COM`
 
