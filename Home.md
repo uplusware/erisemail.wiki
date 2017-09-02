@@ -9,4 +9,4 @@
 * [How to Enable Apache SpamAssassin](https://github.com/uplusware/erisemail/wiki/How-to-Enable-Apache-SpamAssassin)
 * [WebMail UI](https://github.com/uplusware/erisemail/wiki/WebMail-UI)
 * [WebAdmin UI](https://github.com/uplusware/erisemail/wiki/WebAdmin-UI)
-* [XMPP Federation setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-setup)
+* [XMPP Federation Setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-Setup)
