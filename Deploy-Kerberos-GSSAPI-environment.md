@@ -2,10 +2,13 @@
 ```
 sudo apt-get install krb5-admin-server
 sudo apt-get install krb5-kdc
+
 sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
+
 sudo krb5_newrealm
 sudo kdb5_util create ERISESOFT.COM -s
+
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 
