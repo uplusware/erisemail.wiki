@@ -18,24 +18,24 @@ sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
 
 sudo krb5_newrealm
-sudo kdb5_util create ERISESOFT.COM -s
+sudo kdb5_util create DEMO.COM -s
 
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 
-sudo kadmin.local -q 'addprinc -randkey imap/mail.erisesoft.com@ERISESOFT.COM'
-sudo kadmin.local -q 'addprinc -randkey pop/mail.erisesoft.com@ERISESOFT.COM'
-sudo kadmin.local -q 'addprinc -randkey smtp/mail.erisesoft.com@ERISESOFT.COM'
-sudo kadmin.local -q 'addprinc -randkey xmpp/mail.erisesoft.com@ERISESOFT.COM'
+sudo kadmin.local -q 'addprinc -randkey imap/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'addprinc -randkey pop/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'addprinc -randkey smtp/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'addprinc -randkey xmpp/mail.demo.com@DEMO.COM'
 
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.erisesoft.com@ERISESOFT.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.erisesoft.com@ERISESOFT.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.erisesoft.com@ERISESOFT.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.demo.com@DEMO.COM'
 
-sudo kadmin.local -q 'addprinc test1@ERISESOFT.COM'
-kadmin.local: ktadd -keytab /tmp/krb5-usr.keytab test1@ERISESOFT.COM
+sudo kadmin.local -q 'addprinc test1@DEMO.COM'
+kadmin.local: ktadd -keytab /tmp/krb5-usr.keytab test1@DEMO.COM
 
-sudo scp /tmp/krb5-srv.keytab mail.erisesoft.com:/etc/krb5.keytab
+sudo scp /tmp/krb5-srv.keytab mail.demo.com:/etc/krb5.keytab
 sudo scp /tmp/krb5-usr.keytab <client>:/etc/krb5.keytab
 ```
 
@@ -44,10 +44,10 @@ sudo scp /tmp/krb5-usr.keytab <client>:/etc/krb5.keytab
 export KRB5_KTNAME=/etc/krb5.keytab
 sudo vim /etc/krb5.conf
 
-kinit -k imap/mail.erisesoft.com
-kinit -k pop/mail.erisesoft.com
-kinit -k smtp/mail.erisesoft.com
-kinit -k xmpp/mail.erisesoft.com
+kinit -k imap/mail.demo.com
+kinit -k pop/mail.demo.com
+kinit -k smtp/mail.demo.com
+kinit -k xmpp/mail.demo.com
 
 klist -k -t /etc/krb5.keytab
 ```
@@ -59,7 +59,7 @@ klist -k -t /etc/krb5.keytab
 ```
 ### Test
 ```
-gsasl --connect mail.erisesoft.com:143 -a test1@erisesoft.com -d
-gsasl --connect mail.erisesoft.com:25 -a test1@erisesoft.com -d
-gsasl --connect mail.erisesoft.com:110 -a test1@erisesoft.com -d
+gsasl --connect mail.demo.com:143 -a test1@demo.com -d
+gsasl --connect mail.demo.com:25 -a test1@demo.com -d
+gsasl --connect mail.demo.com:110 -a test1@demo.com -d
 ```
