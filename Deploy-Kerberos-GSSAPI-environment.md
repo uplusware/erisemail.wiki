@@ -1,8 +1,14 @@
+## Prepare Environment:
+* kdc server
+  * sudo apt-get install krb5-admin-server
+  * sudo apt-get install krb5-kdc
+
+* kdc client(mail server)
+  * sudo apt-get install krb5-user
+
+## Setup
 ### kdc:
 ```
-sudo apt-get install krb5-admin-server
-sudo apt-get install krb5-kdc
-
 sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
 
@@ -31,7 +37,6 @@ sudo scp /tmp/krb5-usr.keytab <client>:/etc/krb5.keytab
 ### mail server:
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
-sudo apt-get install krb5-user
 sudo vim /etc/krb5.conf
 
 kinit -k imap/mail.erisesoft.com
@@ -44,7 +49,6 @@ klist -k -t /etc/krb5.keytab
 ### client:
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
-sudo apt-get install krb5-user
 kinit -k test1
 klist -k -t /etc/krb5.keytab
 ```
