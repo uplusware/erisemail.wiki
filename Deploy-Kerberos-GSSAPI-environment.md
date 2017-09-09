@@ -1,4 +1,10 @@
-## Prepare environment
+## Example Environment
+* KDC Server: kdc.demo.com
+* Realm: DEMO.COM
+* Mail Server: mail.demo.com
+* Mail Client: 192.168.56.101
+
+## Prepare 
 ### KDC Server
 ```
 sudo apt-get install krb5-admin-server
@@ -7,7 +13,7 @@ sudo apt-get install krb5-kdc
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 ```
-### KDC Client (Mail server and Mail Client)
+### KDC Client (Mail Server and Mail Client)
 ```
 sudo apt-get install krb5-user
 ```
@@ -31,12 +37,13 @@ sudo kadmin.local -q 'addprinc -randkey xmpp/mail.demo.com@DEMO.COM'
 sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.demo.com@DEMO.COM'
 sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.demo.com@DEMO.COM'
 sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab xmpp/mail.demo.com@DEMO.COM'
 
 sudo kadmin.local -q 'addprinc test1@DEMO.COM'
-kadmin.local: ktadd -keytab /tmp/krb5-usr.keytab test1@DEMO.COM
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-usr.keytab test1@DEMO.COM'
 
-sudo scp /tmp/krb5-srv.keytab mail.demo.com:/etc/krb5.keytab
-sudo scp /tmp/krb5-usr.keytab <client>:/etc/krb5.keytab
+sudo scp /tmp/krb5-srv.keytab root@mail.demo.com:/etc/krb5.keytab
+sudo scp /tmp/krb5-usr.keytab root@192.168.56.101:/etc/krb5.keytab
 ```
 
 ### Mail Server
