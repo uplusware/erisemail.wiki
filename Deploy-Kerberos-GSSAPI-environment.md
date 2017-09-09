@@ -2,7 +2,10 @@
 * kdc server
   * sudo apt-get install krb5-admin-server
   * sudo apt-get install krb5-kdc
-
+```
+sudo /etc/init.d/krb5-admin-server restart
+sudo /etc/init.d/krb5-kdc restart
+```
 * kdc client(mail server)
   * sudo apt-get install krb5-user
 
