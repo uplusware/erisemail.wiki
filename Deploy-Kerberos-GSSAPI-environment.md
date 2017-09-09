@@ -1,16 +1,18 @@
-## Prepare Environment:
-* kdc server
-  * sudo apt-get install krb5-admin-server
-  * sudo apt-get install krb5-kdc
+## Prepare environment
+### KDC Server
 ```
+sudo apt-get install krb5-admin-server
+sudo apt-get install krb5-kdc
+
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 ```
-* kdc client(mail server)
-  * sudo apt-get install krb5-user
-
+### KDC Client (mail server)
+```
+sudo apt-get install krb5-user
+```
 ## Setup
-### kdc:
+### KDC Server
 ```
 sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
@@ -37,7 +39,7 @@ sudo scp /tmp/krb5-srv.keytab mail.erisesoft.com:/etc/krb5.keytab
 sudo scp /tmp/krb5-usr.keytab <client>:/etc/krb5.keytab
 ```
 
-### mail server:
+### Mail Server
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
 sudo vim /etc/krb5.conf
@@ -49,13 +51,13 @@ kinit -k xmpp/mail.erisesoft.com
 
 klist -k -t /etc/krb5.keytab
 ```
-### client:
+### Client
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
 kinit -k test1
 klist -k -t /etc/krb5.keytab
 ```
-### test:
+### Test
 ```
 gsasl --connect mail.erisesoft.com:143 -a test1@erisesoft.com -d
 gsasl --connect mail.erisesoft.com:25 -a test1@erisesoft.com -d
