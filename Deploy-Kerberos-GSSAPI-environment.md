@@ -7,7 +7,7 @@ sudo apt-get install krb5-kdc
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 ```
-### KDC Client (mail server)
+### KDC Client (Mail server and Mail Client)
 ```
 sudo apt-get install krb5-user
 ```
@@ -51,7 +51,7 @@ kinit -k xmpp/mail.erisesoft.com
 
 klist -k -t /etc/krb5.keytab
 ```
-### Client
+### Mail Client
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
 kinit -k test1
