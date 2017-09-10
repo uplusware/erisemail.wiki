@@ -65,7 +65,7 @@ export KRB5_KTNAME=/etc/krb5.keytab
 kinit -k test1
 klist -k -t /etc/krb5.keytab
 ```
-### Test
+### Test via gsasl in Client
 ```
 gsasl --connect mail.demo.com:143 -a test1@demo.com -d
 gsasl --connect mail.demo.com:25 -a test1@demo.com -d
