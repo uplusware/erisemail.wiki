@@ -1,4 +1,4 @@
-## Example Environment
+## Example Environment(based on Ubuntu)
 * KDC Server: kdc.demo.com
 * Realm: DEMO.COM
 * Mail Server: mail.demo.com
