@@ -16,6 +16,7 @@ sudo /etc/init.d/krb5-kdc restart
 ### KDC Client (Mail Server and Mail Client)
 ```
 sudo apt-get install krb5-user
+sudo apt-get install gsasl 
 ```
 ## Setup
 ### KDC Server
