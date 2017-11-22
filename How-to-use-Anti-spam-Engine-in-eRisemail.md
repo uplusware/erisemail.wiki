@@ -9,7 +9,7 @@
 4. Append a record of engine to eRisemail Filter List, _`/etc/erisemail/mfilter.xml`_
 5. Start the eRisemail service
 
-## Description of Filter List `/etc/erisemail/mfilter.xml`
+### Description of Filter List `/etc/erisemail/mfilter.xml`
 * This XML file storages all eRisemail Filter engines
 * All the engines that are listed will be invoked in any new MTA session (SMTP session) .
 * The invoked order follows the order listed in the XML file.
