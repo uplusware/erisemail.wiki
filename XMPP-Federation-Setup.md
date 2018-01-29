@@ -6,6 +6,7 @@ _NOTE: Only support "Type 6" federation. Please refer to [XEP-0238: XMPP Protoco
 
 2. Create a directory for each XMPP server in `/etc/erisemail/cert/client`.
     * _The directory's name is the domain name of each XMPP server._
+    * eg.: `/etc/erisemail/cert/client/erisexmpp.com`
 
 3. Copy the corresponding ca certification file, client certification file, key file and password file into the related directory
-    * eg.: `/etc/erisemail/cert/client/erisexmpp.com`
+    
