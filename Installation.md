@@ -12,7 +12,7 @@
    * `./config no-shared`
    * `make`
    * `make test`
-* Download Hadoop to /usr/local/hadoop
+* Download Hadoop to `/usr/local/hadoop`
 * Build erisemail
    * `cd src/`
    * `make`
