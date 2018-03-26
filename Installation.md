@@ -4,7 +4,7 @@
 * `sudo apt-get install memcached`
 * `sudo apt-get install libmemcached-dev`
 * Enter the directory the source code of erisemail
-* Downlload and build OpenSSL
+* Download and build OpenSSL
    * Download openssl from http://openssl.org into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
    * Extract and rename or `ln -s` it to `openssl`.
@@ -12,6 +12,7 @@
    * `./config no-shared`
    * `make`
    * `make test`
+* Download Hadoop to /usr/local/hadoop
 * Build erisemail
    * `cd src/`
    * `make`
