@@ -127,6 +127,18 @@
 #### PrivatePath
 * The directory path of private and temporary files
 
+#### HDFSHost 
+* HDFS host
+
+#### HDFSPort 
+* HDFS port
+
+#### HDFSUser 
+* HDFS User
+
+#### HDFSPath 
+* HDFS Path for erisemail
+
 #### HTMLPath
 * The directory path of web files
 
