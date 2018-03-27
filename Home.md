@@ -11,3 +11,4 @@
 * [WebAdmin UI](https://github.com/uplusware/erisemail/wiki/WebAdmin-UI)
 * [MTA Federation](https://github.com/uplusware/erisemail/wiki/MTA-Federation)
 * [XMPP Federation Setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-Setup)
+* [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
