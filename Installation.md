@@ -12,10 +12,10 @@
    * `./config no-shared`
    * `make`
    * `make test`
-* Download Hadoop to `/usr/local/hadoop`
+* Download Hadoop to `/usr/local/hadoop` if want HDFS based.
 * Build erisemail
    * `cd src/`
-   * `make`
+   * `make` or `make HDFS=1` if want HDFS based.
 * Run `release.sh` to generate the installation files package
 * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
