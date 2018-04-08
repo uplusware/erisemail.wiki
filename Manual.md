@@ -228,24 +228,42 @@
 
 #### eriseutil	
 * The utility of erisemail system
-  * Usage: `eriseutil --install`
-  * Usage: `eriseutil --uninstall`
-  * Usage: `eriseutil -a user_group_name password alias [-u|-g] [-A|-U]`
-  * Usage: `eriseutil -a user_group_name alias [-u|-g] [-A|-U]`
-  * Usage: `eriseutil -d user_group_name`
-  * Usage: `eriseutil -p username`
-  * Usage: `eriseutil -A username groupname`
-  * Usage: `eriseutil -D username groupname`
-  * Usage: `eriseutil -l --level`
-  * Usage: `eriseutil -s --level username level_id`
-  * Usage: `eriseutil -s --defaultlevel level_id`
-  * Usage: `eriseutil -a --level level_name level_description level_mailmaxsize level_boxmaxsize level_audit(yes/no) level_mailsizethreshold level_attachsizethreshold`
-  * Usage: `eriseutil -l --user`
-  * Usage: `eriseutil -l --group groupname`
-  * Usage: `eriseutil --disable user_group_name`
-  * Usage: `eriseutil --enable user_group_name`
-  * Usage: `eriseutil --encode`
-  * Usage: `eriseutil --upgrade`
+ 
+`    * Usage:eriseutil --install`
+
+`    * Usage:eriseutil --uninstall`
+
+`    * Usage:eriseutil -a <user|group name> password  alias [-u|-g] [-A|-U]`
+
+`    * Usage:eriseutil -a <user|group name> alias [-u|-g] [-A|-U]`
+
+`    * Usage:eriseutil -d <user|group name>`
+
+`    * Usage:eriseutil -p <user name>`
+
+`    * Usage:eriseutil -A <user name> <group name>`
+
+`    * Usage:eriseutil -D <user name> <group name>`
+
+`    * Usage:eriseutil -l --level`
+
+`    * Usage:eriseutil -s --level <user name> <level id>`
+
+`    * Usage:eriseutil -s --defaultlevel <level id>`
+
+`    * Usage:eriseutil -a --level <level name> <level description> <max-size of per mail> <max-size of whole inbox> <audit [yes|no]> <threshold of whole mail size > <threshold of all attachments size>`
+
+`    * Usage:eriseutil -l --user`
+
+`    * Usage:eriseutil -l --group <group name>`
+
+`    * Usage:eriseutil --disable <user|group name>`
+
+`    * Usage:eriseutil --enable <user|group name>`
+
+`    * Usage:eriseutil --host <user name>`
+
+`    * Usage:eriseutil --encode`
 
 ## Introduction WebMail and WebAdmin
 * Siance v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
