@@ -13,3 +13,4 @@
 * [XMPP Federation Setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-Setup)
 * [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
 * [Enable LDAP](https://github.com/uplusware/erisemail/wiki/Enable-LDAP)
+* [Enable Distributed Cluster](https://github.com/uplusware/erisemail/wiki/Enable-Distributed-Cluster)
