@@ -1,0 +1,1 @@
+use `make DIST=1` to compile the code
