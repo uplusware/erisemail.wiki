@@ -12,3 +12,4 @@
 * [MTA Federation](https://github.com/uplusware/erisemail/wiki/MTA-Federation)
 * [XMPP Federation Setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-Setup)
 * [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
+* [Enable LDAP](https://github.com/uplusware/erisemail/wiki/Enable-LDAP)
