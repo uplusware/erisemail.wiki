@@ -1,3 +1,5 @@
+NOTE: The Distributed Cluster depends on the replication function in MySQL/MariaDB
+
 use `make DIST=1` to compile the code. And install it into every host of cluster.
 
 Pick up one host as master and set `ClusterMaster = yes` and others set `ClusterMaster = no`
