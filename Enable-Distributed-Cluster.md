@@ -1,4 +1,4 @@
-NOTE: The Distributed Cluster depends on the replication function in MySQL/MariaDB
+NOTE: __The distributed cluster is based on the MySQL/MariaDB replication function.__
 
 use `make DIST=1` to compile the code. And install it into every host of cluster.
 
