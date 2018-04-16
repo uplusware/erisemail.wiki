@@ -1,0 +1,1 @@
+use `make LDAP=1` to compile the code
