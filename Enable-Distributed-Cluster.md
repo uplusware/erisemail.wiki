@@ -4,7 +4,7 @@ Pick up one host as master and set `ClusterMaster = yes` and others set `Cluster
 
 `sudo eriseutil --install`
 
-Set mysql replciation seeting in the slaves for the following tables:
+Set mysql replciation in the slaves for the following tables:
 
 `replicate-do-table=erisemail_db.usertbl`
 
