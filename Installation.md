@@ -21,6 +21,8 @@
    edit the path of OPenSSL, hadoop and mysql in the Makefile to your own server set.
 * Build erisemail
    * `make` or `make HDFS=1` if want HDFS based.
+* 'cd ../script'
+*edit the config file of erisemail-utf8.conf
 * Run `release.sh` to generate the installation files package
 * Run `sudo intsall.sh` in installation package
 * configure _/etc/erisemail/erisemail.conf_ 
