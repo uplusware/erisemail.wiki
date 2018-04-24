@@ -1,10 +1,7 @@
 *sudo apt update
 *sudo apt-get install gcc g++ make unzip
 * Install and configure MariaDB and memcached and their development libraries.
-* `sudo apt-get install mariadb-server`
-* `sudo apt-get install libmariadb-client-lgpl-dev`
-* `sudo apt-get install memcached`
-* `sudo apt-get install libmemcached-dev`
+* `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
 
 * Download and build OpenSSL
    * Download openssl from http://openssl.org into the erisemail source code tree.
