@@ -1,9 +1,11 @@
+*sudo apt update
+*sudo apt-get install gcc g++ make unzip
 * Install and configure MariaDB and memcached and their development libraries.
 * `sudo apt-get install mariadb-server`
 * `sudo apt-get install libmariadb-client-lgpl-dev`
 * `sudo apt-get install memcached`
 * `sudo apt-get install libmemcached-dev`
-* Enter the directory the source code of erisemail
+
 * Download and build OpenSSL
    * Download openssl from http://openssl.org into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
@@ -13,8 +15,11 @@
    * `make`
    * `make test`
 * Download Hadoop to `/usr/local/hadoop` if want HDFS based.
-* Build erisemail
+* Enter the directory the source code of erisemail
    * `cd src/`
+   * vim Makefile
+   edit the path of OPenSSL, hadoop and mysql in the Makefile to your own server set.
+* Build erisemail
    * `make` or `make HDFS=1` if want HDFS based.
 * Run `release.sh` to generate the installation files package
 * Run `sudo intsall.sh` in installation package
