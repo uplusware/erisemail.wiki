@@ -10,7 +10,7 @@
    * `./config no-shared`
    * `make`
    * `make test`
-* Download Hadoop to `/usr/local/hadoop` if want HDFS based.
+* Download Hadoop if want HDFS based.
 * Enter the directory the source code of erisemail
    * `cd src/`
 edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own server set.
