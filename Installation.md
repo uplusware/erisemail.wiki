@@ -12,7 +12,7 @@
    * `make test`
 * Download Hadoop if want HDFS based.
 * Enter the directory the source code of erisemail
-   * `cd src/`
+   * `cd src/`  
 edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own server set.
    * `vim Makefile`
 * Build erisemail
