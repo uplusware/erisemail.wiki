@@ -26,3 +26,5 @@ edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own serve
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package
 * Run `sudo /etc/init.d/eriseutil --install` to intstall the server (make sure every step is successful.)
 * Run `sudo /etc/init.d/erisemail start` to start the service
+edit hostname if necessary to your mail domain.
+`vim /etc/hostname` or `#hostname mail_domain`
