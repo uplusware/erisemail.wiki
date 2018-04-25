@@ -1,3 +1,4 @@
+**Install by source code **
 * `sudo apt-get install gcc g++ make openjdk-8-jdk﻿​ unzip`
 * Install and configure MariaDB and memcached and their development libraries.
 * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
@@ -13,18 +14,33 @@
    * `make test`
 * Download Hadoop if want HDFS based, the default path is 'erisemail_path/Hadoop'.
    * `cd src/`  
-edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own server set.  
-   * `vim Makefile`
+edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile to your own set.  
+   * `vim Makefile`  
 * Build erisemail
    * `make` or `make HDFS=1` if want HDFS based.
 * `cd ../script`  
-*edit the file of erisemail-utf8.conf,set domain,the database config.
-`vim erisemail-utf8.conf`
-* Run `release.sh` to generate the installation files package
-* Run `sudo intsall.sh` in installation package
-* configure _/etc/erisemail/erisemail.conf_ 
- * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package
-* Run `sudo /etc/init.d/eriseutil --install` to intstall the server (make sure every step is successful.)
-* Run `sudo /etc/init.d/erisemail start` to start the service  
-edit hostname if necessary to your mail domain.
+*edit the file of erisemail-utf8.conf. set domain, database.
+`vim erisemail-utf8.conf`  
+*edit hostname if necessary to your mail domain.
 `vim /etc/hostname` or `#hostname mail_domain`
+*goto mariadb  create database of erisemail.
+ `CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`
+`cd ../`
+* Run `release.sh` to generate the installation files package
+* Run `bash build_release_install.sh` in installation package
+*Run `/usr/bin/eriseutil --install`   
+*Run`/usr/bin/erisemaild`  
+ * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package
+**Install by binary **  
+`sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`  
+*goto mariadb  create database of erisemail.
+ `>CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`
+download install package http://uplusware.org/.  
+run `tar -xzf erisemail_***.gz`  
+run `cd erisemail_filename` 
+install erisemail:   
+`eriseutil --install`  
+`bash install.sh`  
+start or stop
+`erisemaild start`  
+`erisemaild stop`
