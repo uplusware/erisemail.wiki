@@ -34,14 +34,14 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
   
 **Install by binary **  
 `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`  
-*goto mariadb  create database of erisemail.
- `>CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`
+*goto mariadb  create database of erisemail.  
+ `>CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`  
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
-run `cd erisemail_filename` 
+run `cd erisemail_filename`  
 install erisemail:   
 `eriseutil --install`  
 `bash install.sh`  
-start or stop
+start or stop  
 `erisemaild start`  
 `erisemaild stop`
