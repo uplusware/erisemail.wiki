@@ -12,9 +12,8 @@
    * `make`
    * `make test`
 * Download Hadoop if want HDFS based, the default path is 'erisemail_path/Hadoop'.
-
    * `cd src/`  
-edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own server set.
+edit the path of OPenSSL, hadoop,jvm and mysql in the Makefile to your own server set.  
    * `vim Makefile`
 * Build erisemail
    * `make` or `make HDFS=1` if want HDFS based.
