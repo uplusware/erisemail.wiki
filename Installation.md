@@ -6,11 +6,8 @@
 * enter mariadb, update password of root and add erisemail database ：
 `#mysql`  
 `>use mysql; `  
-`>update user set password=PASSWORD('your password') where user='root'; `  
-`>insert into user(user,password,host) values ('email','your password','localhost'); `  
-`>grant create,select, insert, update,delete,alter,drop on *.*  to email@'localhost'  identified by 'your password'; `  
-`>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `  
-`>flush privileges; `  
+`>update user set password=PASSWORD('your password') where user='root'; `   
+`>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `   
 `>exit； `  
   
 **Install by source code **  
@@ -36,7 +33,6 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 *edit the file of erisemail-utf8.conf. set domain, database.  
 `vim erisemail-utf8.conf`    
 `cd ../`  
-* Run `release.sh` to generate the installation files package  
 * Run `bash build_release_install.sh` in installation package  
 *Run `/usr/bin/eriseutil --install`  
 start or stop erisemail:   
