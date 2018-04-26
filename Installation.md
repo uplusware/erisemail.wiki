@@ -28,8 +28,10 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 `cd ../`
 * Run `release.sh` to generate the installation files package  
 * Run `bash build_release_install.sh` in installation package
-*Run `/usr/bin/eriseutil --install`   
-*Run`/usr/bin/erisemaild`  
+*Run `/usr/bin/eriseutil --install` 
+start or stop erisemail:   
+*Run`/usr/bin/erisemaild start`  
+*Run`/usr/bin/erisemaild stop`  
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
   
 ** Install by binary **  
