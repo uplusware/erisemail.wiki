@@ -26,7 +26,7 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 *goto mariadb  create database of erisemail.
  `CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`
 `cd ../`
-* Run `release.sh` to generate the installation files package
+* Run `release.sh` to generate the installation files package  
 * Run `bash build_release_install.sh` in installation package
 *Run `/usr/bin/eriseutil --install`   
 *Run`/usr/bin/erisemaild`  
