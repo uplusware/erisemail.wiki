@@ -23,16 +23,16 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 * Build erisemail
    * `make` or `make HDFS=1` if want HDFS based.
 * `cd ../script`  
-*edit the file of erisemail-utf8.conf. set domain, database.
+*edit the file of erisemail-utf8.conf. set domain, database.  
 `vim erisemail-utf8.conf`  
-*edit hostname if necessary to your mail domain.
-`vim /etc/hostname` or `#hostname mail_domain`
-*goto mariadb  create database of erisemail.
- `CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`
-`cd ../`
+*edit hostname if necessary to your mail domain.  
+`vim /etc/hostname` or `#hostname mail_domain`  
+*goto mariadb  create database of erisemail.  
+ `CREATE DATABASE erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci;`  
+`cd ../`  
 * Run `release.sh` to generate the installation files package  
-* Run `bash build_release_install.sh` in installation package
-*Run `/usr/bin/eriseutil --install` 
+* Run `bash build_release_install.sh` in installation package  
+*Run `/usr/bin/eriseutil --install`  
 start or stop erisemail:   
 *Run`/usr/bin/erisemaild start`  
 *Run`/usr/bin/erisemaild stop`  
