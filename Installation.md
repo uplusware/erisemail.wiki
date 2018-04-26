@@ -34,9 +34,7 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
    * `make` or `make HDFS=1` if want HDFS based.
 * `cd ../script`  
 *edit the file of erisemail-utf8.conf. set domain, database.  
-`vim erisemail-utf8.conf`  
-*edit hostname if necessary to your mail domain.  
-`vim /etc/hostname` or `#hostname mail_domain`   
+`vim erisemail-utf8.conf`    
 `cd ../`  
 * Run `release.sh` to generate the installation files package  
 * Run `bash build_release_install.sh` in installation package  
@@ -50,11 +48,13 @@ start or stop erisemail:
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
 run `cd erisemail_filename`  
-
+  
 install erisemail:   
-
 `sudo eriseutil --install`  
 `bash install.sh`  
 start or stop  
 *Run`/usr/bin/erisemaild start`  
 *Run`/usr/bin/erisemaild stop` 
+
+*edit hostname if necessary to your mail domain.  
+`vim /etc/hostname` or `#hostname mail_domain` 
