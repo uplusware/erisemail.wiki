@@ -7,14 +7,14 @@
 
 * Enter the directory the source code of erisemail
 * Download and build OpenSSL
-   * Download openssl from http://openssl.org into the erisemail source code tree.
+   * Download openssl from https://www.openssl.org/source/ into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
    * Extract and rename or `ln -s` it to `openssl`,the default path is 'erisemail_path/openssl'.
    * `cd openssl`
    * `./config no-shared`
    * `make`
    * `make test`
-* Download Hadoop if want HDFS based, the default path is 'erisemail_path/Hadoop'.
+* Download Hadoop http://hadoop.apache.org/releases.html if want HDFS based, the default path is 'erisemail_path/Hadoop'.
    * `cd src/`  
 edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile to your own set.  
    * `vim Makefile`  
