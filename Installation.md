@@ -45,5 +45,5 @@ install erisemail:
 `sudo eriseutil --install`  
 `bash install.sh`  
 start or stop  
-`sudo /etc/init.d/erisemaild start`  
-`sudo /etc/init.d/erisemaild stop`
+*Run`/usr/bin/erisemaild start`  
+*Run`/usr/bin/erisemaild stop` 
