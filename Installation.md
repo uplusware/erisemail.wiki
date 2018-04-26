@@ -1,10 +1,20 @@
-**Install by source code **  
-*`sudo apt update`  
+ *`sudo apt update`  
 *`sudo apt upgrade` 
-* `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
+  
 * Install and configure MariaDB and memcached and their development libraries.
 * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
-
+* enter into mariadb, update password of root and add erisemail database
+`#mysql`  
+`>use mysql; `  
+`>update user set password=PASSWORD('your password') where user='root'; `  
+`>insert into user(user,password,host) values ('email','your password','localhost'); `  
+`>grant create,select, insert, update,delete,alter,drop on *.*  to email@'localhost'  identified by 'your password'; `  
+`>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `  
+`>flush privileges; `  
+`>exit； `  
+  
+**Install by source code **  
+* `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
 * Enter the directory the source code of erisemail
 * Download and build OpenSSL
    * Download openssl from https://www.openssl.org/source/ into the erisemail source code tree.
@@ -39,7 +49,6 @@ start or stop erisemail:
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
   
 ** Install by binary **  
-`sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`  
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
 run `cd erisemail_filename`  
