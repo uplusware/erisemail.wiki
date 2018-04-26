@@ -1,4 +1,6 @@
-**Install by source code **
+**Install by source code **  
+*`sudo apt update`  
+*`sudo apt upgrade` 
 * `sudo apt-get install gcc g++ make openjdk-8-jre﻿​ unzip`
 * Install and configure MariaDB and memcached and their development libraries.
 * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
