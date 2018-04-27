@@ -9,7 +9,18 @@
 `>update user set password=PASSWORD('your password') where user='root'; `   
 `>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `   
 `>exit； `  
+** Install by binary **  
+download install package http://uplusware.org/.  
+run `tar -xzf erisemail_***.gz`  
+run `cd erisemail_filename`  
   
+install erisemail:   
+`sudo eriseutil --install`  
+`bash install.sh`  
+start or stop  
+*Run`/usr/bin/erisemaild start`  
+*Run`/usr/bin/erisemaild stop`   
+   
 **Install by source code **  
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
 * Enter the directory the source code of erisemail
@@ -39,18 +50,6 @@ start or stop erisemail:
 *Run`/usr/bin/erisemaild start`  
 *Run`/usr/bin/erisemaild stop`  
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
-  
-** Install by binary **  
-download install package http://uplusware.org/.  
-run `tar -xzf erisemail_***.gz`  
-run `cd erisemail_filename`  
-  
-install erisemail:   
-`sudo eriseutil --install`  
-`bash install.sh`  
-start or stop  
-*Run`/usr/bin/erisemaild start`  
-*Run`/usr/bin/erisemaild stop` 
 
 *edit hostname to your mail domain.  
 `vim /etc/hostname` or `#hostname mail_domain` 
