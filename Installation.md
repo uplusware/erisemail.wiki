@@ -9,6 +9,7 @@
 `>update user set password=PASSWORD('your password') where user='root'; `   
 `>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `   
 `>exit； `  
+   
 ** Install by binary **  
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
