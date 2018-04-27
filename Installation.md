@@ -52,5 +52,6 @@ start or stop
 *Run`/usr/bin/erisemaild start`  
 *Run`/usr/bin/erisemaild stop` 
 
-*edit hostname if necessary to your mail domain.  
+*edit hostname to your mail domain.  
 `vim /etc/hostname` or `#hostname mail_domain` 
+can resolve the error 'Helo command rejected: need fully-qualified hostname';
