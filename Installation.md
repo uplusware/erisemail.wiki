@@ -14,7 +14,7 @@
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
 run `cd erisemail_filename`  
-*edit the file of erisemail-utf8.conf. set domain, database.
+*edit the file of erisemail-utf8.conf. set domain, database.  
 `vim erisemail.conf`  
 install erisemail:   
 `sudo eriseutil --install`  
