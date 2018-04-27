@@ -3,7 +3,7 @@
   
 * Install and configure MariaDB and memcached and their development libraries.
 * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`  
-* enter mariadb, update password of root and add erisemail database ：
+* enter mariadb, update password of root and add erisemail database ：  
 `#mysql`  
 `>use mysql; `  
 `>update user set password=PASSWORD('your password') where user='root'; `   
