@@ -2,26 +2,20 @@
 * `sudo apt upgrade` 
   
 * Install and configure MariaDB and memcached and their development libraries.
-* `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`  
-* enter mariadb, update password of root and add erisemail database ：  
-`# mysql`  
-`> use mysql; `  
-`> update user set password=PASSWORD('your password') where user='root'; `   
-`> CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `   
-`> exit； `  
+  * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev` 
    
 # Install by binary
-download install package http://uplusware.org/.  
-run `tar -xzf erisemail_***.gz`  
-run `cd erisemail_filename`  
-* edit the file of erisemail-utf8.conf. set domain, database.  
-`vim erisemail.conf`  
-install erisemail:   
+### Download install package from http://uplusware.org/.  
+Run `tar -xzf erisemail_***.gz`  
+Run `cd erisemail_filename`  
+Edit the file of erisemail-utf8.conf. set domain, database and others.  
+
+* install erisemail:   
 `sudo eriseutil --install`  
 `bash install.sh`  
-start or stop  
-* Run`/usr/bin/erisemaild start`  
-* Run`/usr/bin/erisemaild stop`   
+Start or Stop the service
+* Run `/usr/bin/erisemaild start`  
+* Run `/usr/bin/erisemaild stop`   
    
 # Install by source code
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
