@@ -20,8 +20,8 @@ install erisemail:
 `sudo eriseutil --install`  
 `bash install.sh`  
 start or stop  
-*Run`/usr/bin/erisemaild start`  
-*Run`/usr/bin/erisemaild stop`   
+* Run`/usr/bin/erisemaild start`  
+* Run`/usr/bin/erisemaild stop`   
    
 # Install by source code
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
