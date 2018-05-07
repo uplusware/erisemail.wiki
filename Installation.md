@@ -10,7 +10,7 @@
 `>CREATE DATABASE IF NOT EXISTS erisemail_db DEFAULT CHARSET utf8 COLLATE utf8_general_ci; `   
 `>exit； `  
    
-** Install by binary **  
+# Install by binary
 download install package http://uplusware.org/.  
 run `tar -xzf erisemail_***.gz`  
 run `cd erisemail_filename`  
@@ -23,7 +23,7 @@ start or stop
 *Run`/usr/bin/erisemaild start`  
 *Run`/usr/bin/erisemaild stop`   
    
-** Install by source code **  
+# Install by source code
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
 * Enter the directory the source code of erisemail
 * Download and build OpenSSL
