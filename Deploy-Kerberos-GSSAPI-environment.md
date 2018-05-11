@@ -57,9 +57,8 @@ klist -k -t /etc/krb5.keytab
 ```
 ### Mail Client
 ```
-export KRB5_KTNAME=/etc/krb5.keytab
-kinit -k test1
-klist -k -t /etc/krb5.keytab
+kinit test1
+
 ```
 ### Test via gsasl in Client
 ```
