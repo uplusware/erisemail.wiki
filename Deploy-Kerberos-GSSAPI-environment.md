@@ -1,7 +1,7 @@
 ## Example Environment(based on Ubuntu)
-* KDC Server: kdc.demo.com
-* Realm: DEMO.COM
-* Mail Server: mail.demo.com
+* KDC Server: kdc.example.com
+* Realm: EXAMPLE.COM
+* Mail Server: mail.example.com
 * Mail Client: 192.168.56.101
 
 ## Prepare 
@@ -23,26 +23,26 @@ sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
 
 sudo krb5_newrealm
-sudo kdb5_util create DEMO.COM -s
+sudo kdb5_util create EXAMPLE.COM -s
 
 sudo /etc/init.d/krb5-admin-server restart
 sudo /etc/init.d/krb5-kdc restart
 
-sudo kadmin.local -q 'addprinc -randkey imap/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'addprinc -randkey pop/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'addprinc -randkey smtp/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'addprinc -randkey xmpp/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'addprinc -randkey imap/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'addprinc -randkey pop/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'addprinc -randkey smtp/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'addprinc -randkey xmpp/mail.example.com@EXAMPLE.COM'
 
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.demo.com@DEMO.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab xmpp/mail.demo.com@DEMO.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab xmpp/mail.example.com@EXAMPLE.COM'
 
-sudo kadmin.local -q 'addprinc test1@DEMO.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-usr.keytab test1@DEMO.COM'
+sudo kadmin.local -q 'addprinc test1@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-usr.keytab test1@EXAMPLE.COM'
 
-sudo scp /tmp/krb5-srv.keytab root@mail.demo.com:/etc/krb5.keytab
-sudo scp /tmp/krb5-usr.keytab root@192.168.56.101:/etc/krb5.keytab
+sudo scp /tmp/krb5-srv.keytab root@mail.example.com:/etc/krb5.keytab
+
 ```
 
 ### Mail Server
@@ -50,10 +50,10 @@ sudo scp /tmp/krb5-usr.keytab root@192.168.56.101:/etc/krb5.keytab
 export KRB5_KTNAME=/etc/krb5.keytab
 sudo vim /etc/krb5.conf
 
-kinit -k imap/mail.demo.com
-kinit -k pop/mail.demo.com
-kinit -k smtp/mail.demo.com
-kinit -k xmpp/mail.demo.com
+kinit -k imap/mail.example.com
+kinit -k pop/mail.example.com
+kinit -k smtp/mail.example.com
+kinit -k xmpp/mail.example.com
 
 klist -k -t /etc/krb5.keytab
 ```
@@ -65,7 +65,7 @@ klist -k -t /etc/krb5.keytab
 ```
 ### Test via gsasl in Client
 ```
-gsasl --connect mail.demo.com:143 -a test1@demo.com -d
-gsasl --connect mail.demo.com:25 -a test1@demo.com -d
-gsasl --connect mail.demo.com:110 -a test1@demo.com -d
+gsasl --connect mail.example.com:143 -a test1@example.com -d
+gsasl --connect mail.example.com:25 -a test1@example.com -d
+gsasl --connect mail.example.com:110 -a test1@example.com -d
 ```
