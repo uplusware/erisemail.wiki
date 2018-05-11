@@ -33,15 +33,14 @@ sudo kadmin.local -q 'addprinc -randkey pop/mail.example.com@EXAMPLE.COM'
 sudo kadmin.local -q 'addprinc -randkey smtp/mail.example.com@EXAMPLE.COM'
 sudo kadmin.local -q 'addprinc -randkey xmpp/mail.example.com@EXAMPLE.COM'
 
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab imap/mail.example.com@EXAMPLE.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab pop/mail.example.com@EXAMPLE.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab smtp/mail.example.com@EXAMPLE.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-srv.keytab xmpp/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-mail.keytab imap/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-mail.keytab pop/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-mail.keytab smtp/mail.example.com@EXAMPLE.COM'
+sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-mail.keytab xmpp/mail.example.com@EXAMPLE.COM'
 
 sudo kadmin.local -q 'addprinc test1@EXAMPLE.COM'
-sudo kadmin.local -q 'ktadd -keytab /tmp/krb5-usr.keytab test1@EXAMPLE.COM'
 
-sudo scp /tmp/krb5-srv.keytab root@mail.example.com:/etc/krb5.keytab
+sudo scp /tmp/krb5-mail.keytab root@mail.example.com:/etc/erisemail/krb5.keytab
 
 ```
 
@@ -67,5 +66,4 @@ klist -k -t /etc/krb5.keytab
 ```
 gsasl --connect mail.example.com:143 -a test1@example.com -d
 gsasl --connect mail.example.com:25 -a test1@example.com -d
-gsasl --connect mail.example.com:110 -a test1@example.com -d
 ```
