@@ -2,8 +2,7 @@
 * KDC Server: kdc.example.com
 * Realm: EXAMPLE.COM
 * Mail Server: mail.example.com
-* Mail Client: 192.168.56.101
-
+* Mail Client: auth by `kinit test1`
 ## Prepare 
 ### KDC Server
 ```
