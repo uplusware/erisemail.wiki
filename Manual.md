@@ -230,28 +230,30 @@
 ```
 Usage:eriseutil --install
 Usage:eriseutil --uninstall
-Usage:eriseutil --add --USER <user name> <password> <alias> [--ADMIN|--STANDARD]
-Usage:eriseutil --add --USER <user name> <alias> [--ADMIN|--STANDARD]
-Usage:eriseutil --del <user name>
-Usage:eriseutil --add --GROUP <group name> <alias>
-Usage:eriseutil --del <group name>
-Usage:eriseutil --passwd <user name>
-Usage:eriseutil --append <user name> <group name>
-Usage:eriseutil --remove <user name> <group name>
-Usage:eriseutil --list --LEVEL
-Usage:eriseutil --apply --USER <user name> <level id>
-Usage:eriseutil --set --DEFAULT <level id>
-Usage:eriseutil --add --LEVEL <level name>
+Usage:eriseutil --ldapsync
+Usage:eriseutil --add     --USER <user name> <password> <alias> [--ADMIN|--STANDARD]
+Usage:eriseutil --add     --USER <user name> <alias> [--ADMIN|--STANDARD]
+Usage:eriseutil --del     <user name>
+Usage:eriseutil --add     --GROUP <group name> <alias>
+Usage:eriseutil --del     <group name>
+Usage:eriseutil --passwd  <user name>
+Usage:eriseutil --append  <user name> <group name>
+Usage:eriseutil --remove  <user name> <group name>
+Usage:eriseutil --list    --LEVEL
+Usage:eriseutil --apply   --LEVEL <user name> <level id>
+Usage:eriseutil --set     --DEFAULT <level id>
+Usage:eriseutil --add     --LEVEL <level name>
                            <level description>
                            <max-size of per mail>
                            <max-size of whole inbox>
                            <audit [yes|no]>
                            <threshold of whole mail size >
                            <threshold of all attachments size>
-Usage:eriseutil --list --USER
-Usage:eriseutil --list --GROUP <group name>
+Usage:eriseutil --list    --USER
+Usage:eriseutil --list    --GROUP <group name>
 Usage:eriseutil --disable <user|group name>
-Usage:eriseutil --enable <user|group name>
+Usage:eriseutil --host    <user name> <host name>
+Usage:eriseutil --enable  <user|group name>
 Usage:eriseutil --encode
 ```
 ## Introduction WebMail and WebAdmin
