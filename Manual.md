@@ -230,10 +230,10 @@
 ```
 Usage:eriseutil --install
 Usage:eriseutil --uninstall
-Usage:eriseutil --add <user name> <password> <alias> -u [-A|-U]
-Usage:eriseutil --add <user name> <alias> -u [-A|-U]
+Usage:eriseutil --add --user <user name> <password> <alias> [--ADMIN|--USER]
+Usage:eriseutil --add --user <user name> <alias> [--ADMIN|-USER]
 Usage:eriseutil --del <user name>
-Usage:eriseutil --add <group name> <alias> -g
+Usage:eriseutil --add --group <group name> <alias>
 Usage:eriseutil --del <group name>
 Usage:eriseutil --passwd <user name>
 Usage:eriseutil --append <user name> <group name>
