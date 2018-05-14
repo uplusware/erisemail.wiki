@@ -20,6 +20,7 @@ sudo apt-get install gsasl
 ```
 sudo vim /etc/krb5.conf
 sudo vim /etc/krb5kdc/kdc.conf
+sudo scp /etc/krb5.conf root@mail.example.com:/etc/krb5.conf
 
 sudo krb5_newrealm
 
@@ -45,13 +46,6 @@ sudo scp /tmp/krb5-mail.keytab root@mail.example.com:/etc/erisemail/krb5.keytab
 ### Mail Server
 ```
 export KRB5_KTNAME=/etc/krb5.keytab
-sudo vim /etc/krb5.conf
-
-kinit -k imap/mail.example.com
-kinit -k pop/mail.example.com
-kinit -k smtp/mail.example.com
-kinit -k xmpp/mail.example.com
-
 klist -k -t /etc/krb5.keytab
 ```
 ### Mail Client
