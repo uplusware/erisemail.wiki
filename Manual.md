@@ -222,44 +222,7 @@
 #### MEMCACHEDList
 * memcached server list(Format: IP:port). Can be more than one MEMCACHEDList.
 
-## Introducation of erisemail's tools
-
-#### eriseadduser	
-* Add a user to the system except for "admin"(it's the default administrator account id)
-  * Usage: `eriseadduser username password alias`
-
-#### erisedeluser	
-* Remove a user from the system
-  * Usage: `erisedeluser username`
-
-#### eriseaddgroup	
-* Add a group to the system(the group name dpn't permit to be same as appended user name)
-* Usage:eriseaddgroup groupname password alias
-* Usage:eriseaddgroup groupname alias
-
-#### erisedelgroup	
-* Remove a group from the system
-  * Usage: `erisedeluser groupname`
-
-#### eriseaddusertogroup	
-* Insert a user to a mail group
-  * Usage: `eriseaddusertogroup username groupname`
-
-#### erisedeluserfromgroup	
-* Remove a user from a mail group
-  * Usage: `erisedeluserfromgroup username groupname`
-
-#### erisepasswd	
-* Update the password of user or group
-  * `Usage:erisepasswd username | groupname`
-
-#### eriseenableuser	
-* Active the user
-  * Usage: `eriseenableuser username`
-
-#### erisedisableuser	
-* Disable the user
-  * Usage: `erisedisableuser username`
+## Introducation of erisemail's utilities
 
 #### eriseutil	
 * The utility of erisemail system
