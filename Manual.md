@@ -264,42 +264,33 @@
 #### eriseutil	
 * The utility of erisemail system
  
-`    * Usage:eriseutil --install`
-
-`    * Usage:eriseutil --uninstall`
-
-`    * Usage:eriseutil -a <user|group name> password  alias [-u|-g] [-A|-U]`
-
-`    * Usage:eriseutil -a <user|group name> alias [-u|-g] [-A|-U]`
-
-`    * Usage:eriseutil -d <user|group name>`
-
-`    * Usage:eriseutil -p <user name>`
-
-`    * Usage:eriseutil -A <user name> <group name>`
-
-`    * Usage:eriseutil -D <user name> <group name>`
-
-`    * Usage:eriseutil -l --level`
-
-`    * Usage:eriseutil -s --level <user name> <level id>`
-
-`    * Usage:eriseutil -s --defaultlevel <level id>`
-
-`    * Usage:eriseutil -a --level <level name> <level description> <max-size of per mail> <max-size of whole inbox> <audit [yes|no]> <threshold of whole mail size > <threshold of all attachments size>`
-
-`    * Usage:eriseutil -l --user`
-
-`    * Usage:eriseutil -l --group <group name>`
-
-`    * Usage:eriseutil --disable <user|group name>`
-
-`    * Usage:eriseutil --enable <user|group name>`
-
-`    * Usage:eriseutil --host <user name>`
-
-`    * Usage:eriseutil --encode`
-
+```
+Usage:eriseutil --install
+Usage:eriseutil --uninstall
+Usage:eriseutil --add <user name> <password> <alias> -u [-A|-U]
+Usage:eriseutil --add <user name> <alias> -u [-A|-U]
+Usage:eriseutil --del <user name>
+Usage:eriseutil --add <group name> <alias> -g
+Usage:eriseutil --del <group name>
+Usage:eriseutil --passwd <user name>
+Usage:eriseutil --append <user name> <group name>
+Usage:eriseutil --remove <user name> <group name>
+Usage:eriseutil --list --level
+Usage:eriseutil --apply --user <user name> <level id>
+Usage:eriseutil --set --default <level id>
+Usage:eriseutil --add --level <level name>
+                           <level description>
+                           <max-size of per mail>
+                           <max-size of whole inbox>
+                           <audit [yes|no]>
+                           <threshold of whole mail size >
+                           <threshold of all attachments size>
+Usage:eriseutil --list --user
+Usage:eriseutil --list --group <group name>
+Usage:eriseutil --disable <user|group name>
+Usage:eriseutil --enable <user|group name>
+Usage:eriseutil --encode
+```
 ## Introduction WebMail and WebAdmin
 * Siance v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
 * WebMail UI's URL: http://IP:8080 or https://IP:8081
