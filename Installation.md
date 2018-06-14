@@ -43,7 +43,10 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
    eg. LIBJVM_DIR= /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/  
        -I/usr/include/mariadb/  
 * Build erisemail
-   * `make` or `make HDFS=1` if want HDFS based.
+   * `make`
+   * `make LDAP` if want to support LDAP
+   * `make HDFS=1` if want HDFS based.
+   * `make DIST=1` if want clusting
 * `cd ../script`  
 * edit the file of erisemail-utf8.conf. set domain, database.  
 `vim erisemail-utf8.conf`    
