@@ -14,8 +14,8 @@ Edit the file of erisemail-utf8.conf. set domain, database and others.
 `sudo eriseutil --install`  
 `bash install.sh`  
 Start or Stop the service
-* Run `/usr/bin/erisemaild start`  
-* Run `/usr/bin/erisemaild stop`   
+* Run `/etc/init.d/erisemaild start`  
+* Run `/etc/init.d/erisemaild stop`   
    
 # Install by source code
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
