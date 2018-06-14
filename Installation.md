@@ -35,7 +35,8 @@ Start or Stop the service
    * `./config no-shared`
    * `make`
    * `make test`
-* Download Hadoop http://hadoop.apache.org/releases.html if want HDFS based, the default path is 'erisemail_path/Hadoop'.
+* Download and install Hadoop(If want to support HDFS feature)
+   * Download Hadoop http://hadoop.apache.org/releases.html if want HDFS based, the default path is '{ERISEMAIL_SOURCE}/Hadoop'.
    * `cd src/`  
 edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile to your own set.  
    * `vim Makefile`  
