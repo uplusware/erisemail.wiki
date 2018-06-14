@@ -2,8 +2,8 @@
 * `sudo apt upgrade` 
   
 * Install and configure MariaDB and memcached and their development libraries.
-  * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev` 
-   
+  * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev` @Ubuntu
+  * `sudo yum install mariadb-devel.x86_64 libmemcached-devel.x86_64` @Centos7
 # Install by binary
 ### Download install package from http://uplusware.org/.  
 Run `tar -xzf erisemail_***.gz`  
