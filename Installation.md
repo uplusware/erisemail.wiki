@@ -16,8 +16,8 @@ Edit the file of erisemail-utf8.conf. set domain, database and others.
 `sudo eriseutil --install`  
 `bash install.sh`  
 Start or Stop the service
-* Run `/etc/init.d/erisemaild start`  
-* Run `/etc/init.d/erisemaild stop`   
+* Run `/etc/init.d/erisemail start`  
+* Run `/etc/init.d/erisemail stop`   
    
 # Install by source code
 * `sudo apt-get install gcc g++ make openjdk-8-jdk unzip`
@@ -56,8 +56,8 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 * Run `bash build_release_install.sh` in installation package  
 * Run `/usr/bin/eriseutil --install`  
 start or stop erisemail:   
-* Run`/etc/init.d/erisemaild start`  
-* Run`/etc/init.d/erisemaild stop`  
+* Run`/etc/init.d/erisemail start`  
+* Run`/etc/init.d/erisemail stop`  
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
 
 * edit hostname to your mail domain.  
