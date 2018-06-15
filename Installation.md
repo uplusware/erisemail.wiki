@@ -2,8 +2,10 @@
 * `sudo apt upgrade` 
   
 * Install and configure MariaDB and memcached and their development libraries.
-  * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev` @Ubuntu
-  * `sudo yum install mariadb-devel.x86_64 libmemcached-devel.x86_64` @Centos7
+  * Ubuntu-x86_64bit
+      * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
+  * Centos7-x86_64bit
+      * `sudo yum install mariadb-devel.x86_64 libmemcached-devel.x86_64`
 # Install by binary
 ### Download install package from http://uplusware.org/.  
 Run `tar -xzf erisemail_***.gz`  
@@ -54,8 +56,8 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 * Run `bash build_release_install.sh` in installation package  
 * Run `/usr/bin/eriseutil --install`  
 start or stop erisemail:   
-* Run`/usr/bin/erisemaild start`  
-* Run`/usr/bin/erisemaild stop`  
+* Run`/etc/init.d/erisemaild start`  
+* Run`/etc/init.d/erisemaild stop`  
  * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
 
 * edit hostname to your mail domain.  
