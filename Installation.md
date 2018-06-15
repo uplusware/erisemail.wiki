@@ -5,7 +5,7 @@
   * Ubuntu-x86_64bit
       * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
   * Centos7-x86_64bit
-      * `sudo yum install mariadb-devel.x86_64 libmemcached-devel.x86_64`
+      * `sudo yum install mariadb-server.x86_64 mariadb-devel.x86_64 libmemcached-devel.x86_64`
 # Install by binary
 ### Download install package from http://uplusware.org/.  
 Run `tar -xzf erisemail_***.gz`  
