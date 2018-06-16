@@ -58,7 +58,7 @@ edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile 
 start or stop erisemail:   
 * Run`/etc/init.d/erisemail start`  
 * Run`/etc/init.d/erisemail stop`  
- * Please refer README-EN.html or README-ZH.html or [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
+ * Please refer [Online Manual](https://github.com/uplusware/erisemail/wiki/Manual) in the installation package  
 
 * edit hostname to your mail domain.  
 `vim /etc/hostname` or `#hostname mail_domain` 
