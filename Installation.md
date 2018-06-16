@@ -1,6 +1,3 @@
-* `sudo apt update`  
-* `sudo apt upgrade` 
-  
 * Install and configure MariaDB and memcached and their development libraries.
   * Ubuntu-x86_64bit
       * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
