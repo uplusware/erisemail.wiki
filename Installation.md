@@ -24,7 +24,7 @@ Start or Stop the service
 * Enter the directory the source code of erisemail
 * Download and build libtasn1
    * Download libasn1 from https://www.gnu.org/software/libtasn1/
-   * Extract and rename or `ln -s` it to `libtasn1`,the default path is '{ERISEMAIL_SOURCE}/libtasn1'.
+   * Extract and rename or `ln -s` it to `libtasn1`,the default path is '${ERISEMAIL_SOURCE}/libtasn1'.
    * `cd libtasn1`
    * `./configure --enable-shared=no`
    * `make`
@@ -32,7 +32,7 @@ Start or Stop the service
 * Download and build OpenSSL
    * Download openssl from https://www.openssl.org/source/ into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
-   * Extract and rename or `ln -s` it to `openssl`,the default path is '{ERISEMAIL_SOURCE}/openssl'.
+   * Extract and rename or `ln -s` it to `openssl`,the default path is '${ERISEMAIL_SOURCE}/openssl'.
    * `cd openssl`
    * `./config no-shared`
    * `make`
