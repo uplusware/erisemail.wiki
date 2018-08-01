@@ -10,8 +10,8 @@ Run `cd erisemail_filename`
 Edit the file of erisemail-utf8.conf. set domain, database and others.  
 
 * install erisemail:   
+`sudo install.sh` 
 `sudo eriseutil --install`  
-`bash install.sh`  
 Start or Stop the service
 * Run `/etc/init.d/erisemail start`  
 * Run `/etc/init.d/erisemail stop`   
