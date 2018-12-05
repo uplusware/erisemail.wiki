@@ -1,6 +1,6 @@
 * Install and configure MariaDB and memcached and their development libraries.
   * Ubuntu-x86_64bit
-      * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev memcached libmemcached-dev`
+      * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev libmariadbclient-dev memcached libmemcached-dev`
   * Centos7-x86_64bit
       * `sudo yum install mariadb-server.x86_64 mariadb-devel.x86_64 libmemcached-devel.x86_64`
 # Install by binary
