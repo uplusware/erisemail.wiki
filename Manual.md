@@ -65,7 +65,7 @@
 * Enable SMTPS service.(yes/no)
 
 #### SMTPSPort
-* The port of POP3 service
+* The port of SMTPS service
 
 #### POP3SEnable
 * Enable POP3S service.(yes/no)
