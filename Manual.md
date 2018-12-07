@@ -231,11 +231,11 @@ Usage:eriseutil --apply   --LEVEL <user name> <level id>
 Usage:eriseutil --set     --DEFAULT <level id>
 Usage:eriseutil --add     --LEVEL <level name>
                            <level description>
-                           <max-size of per mail>
-                           <max-size of whole inbox>
+                           <max-size of per mail, bytes>
+                           <max-size of whole inbox, bytes>
                            <audit [yes|no]>
-                           <threshold of whole mail size >
-                           <threshold of all attachments size>
+                           <threshold of whole mail size, bytes>
+                           <threshold of all attachments size, bytes>
 Usage:eriseutil --list    --USER
 Usage:eriseutil --list    --GROUP <group name>
 Usage:eriseutil --disable <user|group name>
