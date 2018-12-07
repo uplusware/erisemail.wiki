@@ -244,7 +244,7 @@ Usage:eriseutil --enable  <user|group name>
 Usage:eriseutil --encode
 ```
 ## Introduction WebMail and WebAdmin
-* Siance v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
+* Since v1.3, the system has a built-in web server, and it both supports HTTP and HTTPS.
 * WebMail UI's URL: http://IP:8080 or https://IP:8081
 * WebAdmin UI's URL: http://IP:8080/admin or https://IP:8081/admin
 
