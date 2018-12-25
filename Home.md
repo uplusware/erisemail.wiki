@@ -16,6 +16,6 @@
 * [Enable Distributed Cluster](https://github.com/uplusware/erisemail/wiki/Enable-Distributed-Cluster)
 
 ***
-# 中文帮助
+### 中文帮助
 * [配置手册](https://github.com/uplusware/erisemail/wiki/%E9%85%8D%E7%BD%AE%E6%89%8B%E5%86%8C)
 * [安装步骤](https://github.com/uplusware/erisemail/wiki/%E5%AE%89%E8%A3%85%E6%AD%A5%E9%AA%A4)
