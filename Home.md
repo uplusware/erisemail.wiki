@@ -14,3 +14,7 @@
 * [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
 * [Enable LDAP](https://github.com/uplusware/erisemail/wiki/Enable-LDAP)
 * [Enable Distributed Cluster](https://github.com/uplusware/erisemail/wiki/Enable-Distributed-Cluster)
+
+***
+
+* [配置手册](https://github.com/uplusware/erisemail/wiki/%E9%85%8D%E7%BD%AE%E6%89%8B%E5%86%8C)
