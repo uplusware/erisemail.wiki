@@ -1,6 +1,6 @@
 use `make LDAP=1` to compile the code
 
-LDAP Server Setting Example:
+Address Book(LDAP Server) Setting Example:
 
     Hostname: ldap.erisesoft.com
     Base DN: dc=erisesoft,dc=com
