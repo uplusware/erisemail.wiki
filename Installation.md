@@ -37,8 +37,8 @@ Start or Stop the service
 * Download and install Hadoop(If want to support HDFS feature)
    * Download Hadoop http://hadoop.apache.org/releases.html if want HDFS based, the default path is '{ERISEMAIL_SOURCE}/Hadoop'.
    * `cd src/`  
-edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile to your own set.  
    * `vim Makefile`  
+   edit the dir of OPENSSL_DIR, HADOOP_DIR, LIBJVM_DIR and mariadb in the Makefile to your own set.  
    eg. LIBJVM_DIR= /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/  
        -I/usr/include/mariadb/  
 * Build erisemail
