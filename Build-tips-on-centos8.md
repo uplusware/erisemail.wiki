@@ -1,4 +1,4 @@
-sudo dnf install @mariadb
+```sudo dnf install @mariadb
 sudo systemctl enable --now mariadb
 sudo mysql_secure_installation
 
@@ -31,4 +31,4 @@ wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18
 tar zxvf libmemcached-1.0.18.tar.gz
 ./configurate
 make
-make install
+make install```
