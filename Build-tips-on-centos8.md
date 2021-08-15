@@ -1,8 +1,8 @@
-```sudo dnf install @mariadb
+```
+yum install mariadb.x86_64 yum install mariadb-connector-c-devel.x86_64 libevent-devel.x86_64 libmemcached
+sudo dnf install @mariadb
 sudo systemctl enable --now mariadb
 sudo mysql_secure_installation
-
-yum install mariadb.x86_64 yum install mariadb-connector-c-devel.x86_64 libevent-devel.x86_64 libmemcached
 
 wget https://www.openssl.org/source/openssl-1.1.1k.tar.gz
 tar zxvf openssl-1.1.1k.tar.gz
@@ -25,7 +25,6 @@ yum install perl
 make
 make test
 cd ..
-
 
 wget https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
 tar zxvf libmemcached-1.0.18.tar.gz
