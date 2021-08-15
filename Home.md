@@ -15,6 +15,7 @@
 * [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
 * [Enable LDAP](https://github.com/uplusware/erisemail/wiki/Enable-LDAP)
 * [Enable Distributed Cluster](https://github.com/uplusware/erisemail/wiki/Enable-Distributed-Cluster)
+* [Build tips on centos8](https://github.com/uplusware/erisemail/wiki/Build-tips-on-centos8)
 
 ***
 ### 中文帮助
