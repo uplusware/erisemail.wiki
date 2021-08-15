@@ -26,6 +26,10 @@ Start or Stop the service
    * `./configure --enable-shared=no`
    * `make`
    * `sudo make install`
+* Download and build libmemcached
+   * Download libmemcached, such as https://launchpad.net/libmemcached/1.0/1.0.18/+download/libmemcached-1.0.18.tar.gz
+   * `tar zxvf libmemcached-1.0.18.tar.gz`
+   * `./configurate && make && sudo make install`
 * Download and build OpenSSL
    * Download openssl from https://www.openssl.org/source/ into the erisemail source code tree.
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
