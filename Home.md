@@ -12,7 +12,7 @@
 * [MTA Federation](https://github.com/uplusware/erisemail/wiki/MTA-Federation)
 * [XMPP Federation Setup](https://github.com/uplusware/erisemail/wiki/XMPP-Federation-Setup)
 * [Pidgin XMPP configuration](https://github.com/uplusware/erisemail/wiki/Pidgin-XMPP-configuration)
-* [Enable Haddop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Haddop-HDFS)
+* [Enable Hadoop HDFS](https://github.com/uplusware/erisemail/wiki/Enable-Hadoop-HDFS)
 * [Enable LDAP](https://github.com/uplusware/erisemail/wiki/Enable-LDAP)
 * [Enable Distributed Cluster](https://github.com/uplusware/erisemail/wiki/Enable-Distributed-Cluster)
 * [Build tips on centos8](https://github.com/uplusware/erisemail/wiki/Build-tips-on-centos8)
