@@ -2,7 +2,7 @@
   * Ubuntu16-x86_64bit
       * `sudo apt-get install mariadb-server libmariadb-client-lgpl-dev libmariadbclient-dev memcached libmemcached-dev`
   * CentOS8-x86_64bit
-      * `yum install mariadb.x86_64 yum install mariadb-connector-c-devel.x86_64 libevent-devel.x86_64 libmemcached
+      * `yum install mariadb.x86_64 yum install mariadb-connector-c-devel.x86_64 libevent-devel.x86_64 libmemcached`
       * `dnf install @mariadb`
       * `systemctl enable --now mariadb`
       * `mysql_secure_installation`
