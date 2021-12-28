@@ -39,9 +39,10 @@ Start or Stop the service
        * eg.: `wget https://www.openssl.org/source/openssl-1.0.2j.tar.gz`
    * Extract and rename or `ln -s` it to `openssl`,the default path is '${ERISEMAIL_SOURCE}/openssl'.
    * `cd openssl`
-   * `./config no-shared`
+   * `./config`
    * `make`
    * `make test`
+   * `make install`
 * Download and install Hadoop(If want to support HDFS feature)
    * Download Hadoop http://hadoop.apache.org/releases.html if want HDFS based, the default path is '{ERISEMAIL_SOURCE}/Hadoop'.
    * `cd src/`  
