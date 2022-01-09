@@ -21,7 +21,7 @@ sudo make install
 cd ..
 cd openssl
 yum install perl
-./config no-shared
+./config
 make
 make test
 cd ..
